@@ -1,5 +1,5 @@
 Flow report for top
-Fri Nov 27 17:49:52 2026
+Mon Nov 30 16:02:43 2026
 Quartus Prime Version 23.1std.1 Build 993 05/14/2024 SC Lite Edition
 
 
@@ -41,17 +41,17 @@ https://fpgasoftware.intel.com/eula.
 +-------------------------------------------------------------------------------------+
 ; Flow Summary                                                                        ;
 +------------------------------------+------------------------------------------------+
-; Flow Status                        ; Successful - Fri Nov 27 17:49:52 2026          ;
+; Flow Status                        ; Successful - Mon Nov 30 16:02:43 2026          ;
 ; Quartus Prime Version              ; 23.1std.1 Build 993 05/14/2024 SC Lite Edition ;
 ; Revision Name                      ; top                                            ;
 ; Top-level Entity Name              ; top                                            ;
 ; Family                             ; MAX 10                                         ;
 ; Device                             ; 10M50DAF484C7G                                 ;
 ; Timing Models                      ; Final                                          ;
-; Total logic elements               ; 7,571 / 49,760 ( 15 % )                        ;
-;     Total combinational functions  ; 6,945 / 49,760 ( 14 % )                        ;
-;     Dedicated logic registers      ; 2,091 / 49,760 ( 4 % )                         ;
-; Total registers                    ; 2091                                           ;
+; Total logic elements               ; 7,598 / 49,760 ( 15 % )                        ;
+;     Total combinational functions  ; 6,940 / 49,760 ( 14 % )                        ;
+;     Dedicated logic registers      ; 2,094 / 49,760 ( 4 % )                         ;
+; Total registers                    ; 2094                                           ;
 ; Total pins                         ; 22 / 360 ( 6 % )                               ;
 ; Total virtual pins                 ; 0                                              ;
 ; Total memory bits                  ; 32,768 / 1,677,312 ( 2 % )                     ;
@@ -67,7 +67,7 @@ https://fpgasoftware.intel.com/eula.
 +-------------------+---------------------+
 ; Option            ; Setting             ;
 +-------------------+---------------------+
-; Start date & time ; 11/27/2026 17:43:30 ;
+; Start date & time ; 11/30/2026 15:57:53 ;
 ; Main task         ; Compilation         ;
 ; Revision Name     ; top                 ;
 +-------------------+---------------------+
@@ -78,7 +78,7 @@ https://fpgasoftware.intel.com/eula.
 +-------------------------------------+----------------------------------------+---------------+-------------+-----------------------------------+
 ; Assignment Name                     ; Value                                  ; Default Value ; Entity Name ; Section Id                        ;
 +-------------------------------------+----------------------------------------+---------------+-------------+-----------------------------------+
-; COMPILER_SIGNATURE_ID               ; 10995770589196.179581941022060         ; --            ; --          ; --                                ;
+; COMPILER_SIGNATURE_ID               ; 10995770589196.179607227318692         ; --            ; --          ; --                                ;
 ; EDA_GENERATE_FUNCTIONAL_NETLIST     ; Off                                    ; --            ; --          ; eda_board_design_timing           ;
 ; EDA_GENERATE_FUNCTIONAL_NETLIST     ; Off                                    ; --            ; --          ; eda_board_design_boundary_scan    ;
 ; EDA_GENERATE_FUNCTIONAL_NETLIST     ; Off                                    ; --            ; --          ; eda_board_design_signal_integrity ;
@@ -106,12 +106,12 @@ https://fpgasoftware.intel.com/eula.
 +----------------------+--------------+-------------------------+---------------------+------------------------------------+
 ; Module Name          ; Elapsed Time ; Average Processors Used ; Peak Virtual Memory ; Total CPU Time (on all processors) ;
 +----------------------+--------------+-------------------------+---------------------+------------------------------------+
-; Analysis & Synthesis ; 00:00:27     ; 1.0                     ; 4943 MB             ; 00:00:44                           ;
-; Fitter               ; 00:05:36     ; 1.1                     ; 6182 MB             ; 00:07:19                           ;
+; Analysis & Synthesis ; 00:00:21     ; 1.0                     ; 4943 MB             ; 00:00:32                           ;
+; Fitter               ; 00:04:08     ; 1.5                     ; 6166 MB             ; 00:05:26                           ;
 ; Assembler            ; 00:00:03     ; 1.0                     ; 4836 MB             ; 00:00:03                           ;
-; Timing Analyzer      ; 00:00:06     ; 4.0                     ; 5007 MB             ; 00:00:22                           ;
-; EDA Netlist Writer   ; 00:00:02     ; 1.0                     ; 4706 MB             ; 00:00:02                           ;
-; Total                ; 00:06:14     ; --                      ; --                  ; 00:08:30                           ;
+; Timing Analyzer      ; 00:00:09     ; 5.0                     ; 5008 MB             ; 00:00:22                           ;
+; EDA Netlist Writer   ; 00:00:02     ; 1.0                     ; 4706 MB             ; 00:00:01                           ;
+; Total                ; 00:04:43     ; --                      ; --                  ; 00:06:24                           ;
 +----------------------+--------------+-------------------------+---------------------+------------------------------------+
 
 

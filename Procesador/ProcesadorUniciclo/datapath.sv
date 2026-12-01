@@ -28,7 +28,6 @@ module datapath(input  logic        clk, reset,      // Reloj y reset síncrono
   logic [31:0] FPUResult;                            // Resultado de 32 bits calculado por fpu_alu
   logic [31:0] FResult;                              // Dato final que se escribe en el banco flotante f[rd]
   
-  
 
   // next PC logic/ PC actual
   flopr #(32) pcreg(clk, reset, PCNext, PC); 
@@ -74,7 +73,7 @@ module datapath(input  logic        clk, reset,      // Reloj y reset síncrono
       3'b001:  Result = ReadData;                    // Carga desde memoria lw (original)
       3'b010:  Result = PCPlus4;                     // Dirección de retorno en jal y jalr (original)
       3'b011:  Result = FPUResult;                   // <Conversión float -> int (fcvt.w.s)
-      3'b100:  Result = fRD1;                        // <NUEVO: Copia cruda float -> int (fmv.x.w)
+      3'b100:  Result = fRD1;                        // < Copia cruda float -> int (fmv.x.w)
       default: Result = ALUResult;                   // Valor seguro por defecto
     endcase
   end

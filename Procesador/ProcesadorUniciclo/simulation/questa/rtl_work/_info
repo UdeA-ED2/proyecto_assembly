@@ -11,7 +11,7 @@ cModel Technology
 Z0 dD:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/simulation/questa
 vadder
 Z1 DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
-Z2 !s110 1795032688
+Z2 !s110 1796066290
 !i10b 1
 !s100 dTVW:UXkb?Fc:iUSZ1n:n2
 Z3 !s11b Dg1SIo80bB@j0V0VzS_@n1
@@ -28,7 +28,7 @@ Z6 OV;L;2020.1;71
 r1
 !s85 0
 31
-Z7 !s108 1795032688.000000
+Z7 !s108 1796066290.000000
 !s107 D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/adder.sv|
 !s90 -reportprogress|300|-sv|-work|work|+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo|D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/adder.sv|
 !i113 1
@@ -63,7 +63,7 @@ R9
 R10
 valudec
 R1
-Z12 !s110 1795032691
+Z12 !s110 1796066291
 !i10b 1
 !s100 S5PWWkLRQ>M8CMATdj:Tn3
 R3
@@ -80,7 +80,7 @@ R6
 r1
 !s85 0
 31
-Z13 !s108 1795032691.000000
+Z13 !s108 1796066291.000000
 !s107 D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/aludec.sv|
 !s90 -reportprogress|300|-sv|-work|work|+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo|D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/aludec.sv|
 !i113 1
@@ -91,17 +91,17 @@ vcontroller
 R1
 R2
 !i10b 1
-!s100 0n0KA<EN5zlclM@jnz^6c2
+!s100 B[c]]ZjFfk:=:m;X8YC`Z0
 R3
-Id>:h@=O;MPzaDYBUm0>nk3
+Ifc@5C0FF3;S:dWgQWY2zn1
 R4
 S1
 R0
-w1794608564
+w1795757772
 8D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/controller.sv
 FD:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/controller.sv
 !i122 7
-L0 3 46
+L0 3 86
 R6
 r1
 !s85 0
@@ -117,17 +117,17 @@ vdatapath
 R1
 R2
 !i10b 1
-!s100 7UGCl>QSJ9][n95Df@g9?2
+!s100 9MA9m?OfleOcUWf_c^YZ`3
 R3
-ICC1o[d^Y0BGChfjBSFfG80
+I:i92:zMV7kNz?WOE?]b]=1
 R4
 S1
 R0
-w1794620752
+w1796050676
 8D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/datapath.sv
 FD:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/datapath.sv
 !i122 6
-L0 1 34
+L0 1 82
 R6
 r1
 !s85 0
@@ -141,7 +141,7 @@ R9
 R10
 vextend
 R1
-R2
+Z14 !s110 1796066289
 !i10b 1
 !s100 l9_1Zz[RZjohQaTJBlL5J2
 R3
@@ -158,7 +158,7 @@ R6
 r1
 !s85 0
 31
-Z14 !s108 1795032687.000000
+Z15 !s108 1796066289.000000
 !s107 D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/extend.sv|
 !s90 -reportprogress|300|-sv|-work|work|+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo|D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/extend.sv|
 !i113 1
@@ -167,7 +167,7 @@ R9
 R10
 vflopr
 R1
-Z15 !s110 1795032687
+R14
 !i10b 1
 !s100 >Gf?dV4lK@G^MEz8M835J2
 R3
@@ -184,33 +184,300 @@ R6
 r1
 !s85 0
 31
-R14
+R15
 !s107 D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/flopr.sv|
 !s90 -reportprogress|300|-sv|-work|work|+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo|D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/flopr.sv|
 !i113 1
 R8
 R9
 R10
-vmaindec
+vfpu_add_sub
 R1
-R12
+Z16 DXx4 work 7 fpu_pkg 0 22 <DNnFSnaO2mTPo;3A2`GQ0
+Z17 !s110 1796066293
 !i10b 1
-!s100 d9KTTSl<LZlDmhiNWigDS3
+!s100 [6mjboo8OCPMzM;<F<<J`2
 R3
-IJfTZ1VBjRO>=PiVU8lTc;3
+I_[VMNHOB?4M<[MUV>FUe_3
 R4
 S1
 R0
-Z16 w1794443365
-8D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/maindec.sv
-FD:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/maindec.sv
-!i122 11
-L0 1 26
+w1795662015
+8D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_add_sub.sv
+FD:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_add_sub.sv
+!i122 22
+L0 1 185
+R6
+r1
+!s85 0
+31
+Z18 !s108 1796066293.000000
+!s107 D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_add_sub.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo|D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_add_sub.sv|
+!i113 1
+R8
+R9
+R10
+vfpu_alu
+R1
+R16
+Z19 !s110 1796066292
+!i10b 1
+!s100 =Rz8DP07RUK72]Yj0L>2W2
+R3
+IB9E0hiZFMBA>CaPimJc9E1
+R4
+S1
+R0
+w1795661845
+8D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_alu.sv
+FD:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_alu.sv
+!i122 17
+L0 3 147
 R6
 r1
 !s85 0
 31
 R13
+!s107 D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_alu.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo|D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_alu.sv|
+!i113 1
+R8
+R9
+R10
+vfpu_div
+R1
+R16
+R19
+!i10b 1
+!s100 [Kk5O2PGRX]Rnle56I3Y_3
+R3
+I?I0Xj=<=P`A[CEXzPgnPD1
+R4
+S1
+R0
+w1795661993
+8D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_div.sv
+FD:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_div.sv
+!i122 21
+L0 2 102
+R6
+r1
+!s85 0
+31
+Z20 !s108 1796066292.000000
+!s107 D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_div.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo|D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_div.sv|
+!i113 1
+R8
+R9
+R10
+vfpu_f2i
+R1
+R16
+R19
+!i10b 1
+!s100 35>^I7GEA29FPnPXgC^`P2
+R3
+IeNi0gBKX19dBRO7I7ULDa1
+R4
+S1
+R0
+w1795748733
+8D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_f2i.sv
+FD:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_f2i.sv
+!i122 19
+L0 2 89
+R6
+r1
+!s85 0
+31
+R20
+!s107 D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_f2i.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo|D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_f2i.sv|
+!i113 1
+R8
+R9
+R10
+vfpu_i2f
+R1
+R16
+R19
+!i10b 1
+!s100 fN:90T>KckkSY?2EdQ0?E3
+R3
+IkD6Rj9Rj9C:1A6;S45>a`0
+R4
+S1
+R0
+w1795661922
+8D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_i2f.sv
+FD:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_i2f.sv
+!i122 18
+L0 4 64
+R6
+r1
+!s85 0
+31
+R20
+!s107 D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_i2f.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo|D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_i2f.sv|
+!i113 1
+R8
+R9
+R10
+vfpu_mul
+R1
+R16
+R19
+!i10b 1
+!s100 D8MM`d85CG_ES4J;Y94L^1
+R3
+INW<O6hYM]1iGDicd@V69A1
+R4
+S1
+R0
+w1795661973
+8D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_mul.sv
+FD:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_mul.sv
+!i122 20
+L0 2 95
+R6
+r1
+!s85 0
+31
+R20
+!s107 D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_mul.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo|D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_mul.sv|
+!i113 1
+R8
+R9
+R10
+Xfpu_pkg
+R1
+R12
+!i10b 1
+!s100 RdnmgTFfJC_hQMg1]hN6S1
+R3
+I<DNnFSnaO2mTPo;3A2`GQ0
+V<DNnFSnaO2mTPo;3A2`GQ0
+S1
+R0
+w1795661869
+8D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_pkg.sv
+FD:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_pkg.sv
+!i122 14
+L0 3 0
+R6
+r1
+!s85 0
+31
+R13
+!s107 D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_pkg.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo|D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_pkg.sv|
+!i113 1
+R8
+R9
+R10
+vfpu_unpack
+R1
+R12
+!i10b 1
+!s100 fIGLR11l9KT?V4>8bH0oQ1
+R3
+I91C4oWm?Qc]<RA44gMD7a2
+R4
+S1
+R0
+w1795661897
+8D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_unpack.sv
+FD:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_unpack.sv
+!i122 15
+L0 5 44
+R6
+r1
+!s85 0
+31
+R13
+!s107 D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_unpack.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo|D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_unpack.sv|
+!i113 1
+R8
+R9
+R10
+vfpudec
+R1
+R16
+R17
+!i10b 1
+!s100 H8mBCBllMbEG<LIKb?9Cn1
+R3
+I`6;XN[[FU8JjXdTo=MANS1
+R4
+S1
+R0
+w1795750811
+8D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpudec.sv
+FD:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpudec.sv
+!i122 23
+L0 4 93
+R6
+r1
+!s85 0
+31
+R18
+!s107 D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpudec.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo|D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpudec.sv|
+!i113 1
+R8
+R9
+R10
+vfregfile
+R1
+R12
+!i10b 1
+!s100 8XITR24^dkDk<mjc]2AQH1
+R3
+IjzUg]<3U;:98K7WA[=[Ra0
+R4
+S1
+R0
+w1795823744
+8D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fregfile.sv
+FD:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fregfile.sv
+!i122 16
+L0 2 22
+R6
+r1
+!s85 0
+31
+R13
+!s107 D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fregfile.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo|D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fregfile.sv|
+!i113 1
+R8
+R9
+R10
+vmaindec
+R1
+R2
+!i10b 1
+!s100 Mh;YeIUel6:PkE>IjjYDA1
+R3
+I=A=ifMV5h9lXMRaFOazb>2
+R4
+S1
+R0
+w1795668318
+8D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/maindec.sv
+FD:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/maindec.sv
+!i122 11
+L0 2 27
+R6
+r1
+!s85 0
+31
+R7
 !s107 D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/maindec.sv|
 !s90 -reportprogress|300|-sv|-work|work|+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo|D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/maindec.sv|
 !i113 1
@@ -219,7 +486,7 @@ R9
 R10
 vmem
 R1
-R15
+!s110 1796066284
 !i10b 1
 !s100 h]_J?@1fmHC4fC:18dWjk2
 R3
@@ -236,7 +503,7 @@ R6
 r1
 !s85 0
 31
-!s108 1795032686.000000
+!s108 1796066284.000000
 !s107 D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv|
 !s90 -reportprogress|300|-sv|-work|work|+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo|D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv|
 !i113 1
@@ -245,7 +512,7 @@ R9
 R10
 vmux2
 R1
-R15
+R14
 !i10b 1
 !s100 m@oD[eJ_29@=a4DX4mo>^3
 R3
@@ -262,7 +529,7 @@ R6
 r1
 !s85 0
 31
-R14
+R15
 !s107 D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mux2.sv|
 !s90 -reportprogress|300|-sv|-work|work|+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo|D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mux2.sv|
 !i113 1
@@ -297,7 +564,7 @@ R9
 R10
 vregfile
 R1
-R15
+R14
 !i10b 1
 !s100 0fHgj<ikEo7BYom2M[jDR1
 R3
@@ -314,7 +581,7 @@ R6
 r1
 !s85 0
 31
-R14
+R15
 !s107 D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/regfile.sv|
 !s90 -reportprogress|300|-sv|-work|work|+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo|D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/regfile.sv|
 !i113 1
@@ -323,50 +590,50 @@ R9
 R10
 vriscvsingle
 R1
-R12
+R2
 !i10b 1
-!s100 dE;U:>E2L5]G1N6_Y^EOF3
+!s100 BgLBjLmgfe=60;_3agaIn2
 R3
-I4[zoo[YfUD9aENYSK_EhL1
+I_]ob;9no]cL3UT^SJ8ncJ3
 R4
 S1
 R0
-R16
+w1795757402
 8D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/riscvsingle.sv
 FD:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/riscvsingle.sv
 !i122 10
-L0 1 22
+L0 1 33
 R6
 r1
 !s85 0
 31
-R13
+R7
 !s107 D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/riscvsingle.sv|
 !s90 -reportprogress|300|-sv|-work|work|+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo|D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/riscvsingle.sv|
 !i113 1
 R8
 R9
 R10
-vtestbench_peripherals
+vtb_riscv_fpu
 R1
-!s110 1795032700
+!s110 1796066297
 !i10b 1
-!s100 gGOQPNWObUWQzM?WEVg][3
+!s100 >H3SnX6il6U;>Y46DKCQ83
 R3
-IWU[O;<lQj2QekALfloCGz3
+I@UOLW_WVDQz=T>X_aGJZB3
 R4
 S1
 R0
-R5
+w1795989430
 8D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/testbench_peripherals.sv
 FD:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/testbench_peripherals.sv
-!i122 14
-L0 5 28
+!i122 24
+L0 5 92
 R6
 r1
 !s85 0
 31
-!s108 1795032700.000000
+!s108 1796066297.000000
 !s107 D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/testbench_peripherals.sv|
 !s90 -reportprogress|300|-work|work|D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/testbench_peripherals.sv|
 !i113 1
@@ -374,7 +641,7 @@ o-work work
 R10
 vtop
 R1
-R15
+R14
 !i10b 1
 !s100 ;KZ8LzRSW[[ndmXf;7i9<3
 R3
@@ -382,7 +649,7 @@ I5bSZXgZ]ZiiJZbXK`ic6o0
 R4
 S1
 R0
-w1794608748
+w1795033172
 8D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/top.sv
 FD:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/top.sv
 !i122 1
@@ -391,7 +658,7 @@ R6
 r1
 !s85 0
 31
-R14
+R15
 !s107 D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/top.sv|
 !s90 -reportprogress|300|-sv|-work|work|+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo|D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/top.sv|
 !i113 1

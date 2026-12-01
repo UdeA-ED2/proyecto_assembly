@@ -19,4 +19,14 @@ vlog -sv -work work +incdir+D:/CosasUdeA/DIGITALES\ II/LAB/RiscV-SystemVerilog/P
 vlog -sv -work work +incdir+D:/CosasUdeA/DIGITALES\ II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo {D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/maindec.sv}
 vlog -sv -work work +incdir+D:/CosasUdeA/DIGITALES\ II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo {D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/aludec.sv}
 vlog -sv -work work +incdir+D:/CosasUdeA/DIGITALES\ II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo {D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mux3.sv}
+vlog -sv -work work +incdir+D:/CosasUdeA/DIGITALES\ II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo {D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_pkg.sv}
+vlog -sv -work work +incdir+D:/CosasUdeA/DIGITALES\ II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo {D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_unpack.sv}
+vlog -sv -work work +incdir+D:/CosasUdeA/DIGITALES\ II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo {D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fregfile.sv}
+vlog -sv -work work +incdir+D:/CosasUdeA/DIGITALES\ II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo {D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_alu.sv}
+vlog -sv -work work +incdir+D:/CosasUdeA/DIGITALES\ II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo {D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_i2f.sv}
+vlog -sv -work work +incdir+D:/CosasUdeA/DIGITALES\ II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo {D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_f2i.sv}
+vlog -sv -work work +incdir+D:/CosasUdeA/DIGITALES\ II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo {D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_mul.sv}
+vlog -sv -work work +incdir+D:/CosasUdeA/DIGITALES\ II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo {D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_div.sv}
+vlog -sv -work work +incdir+D:/CosasUdeA/DIGITALES\ II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo {D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_add_sub.sv}
+vlog -sv -work work +incdir+D:/CosasUdeA/DIGITALES\ II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo {D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpudec.sv}
 

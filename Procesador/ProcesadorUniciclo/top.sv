@@ -18,17 +18,32 @@ module top(input logic clk, nreset,
 	logic [31:0] PCNext, Instr, ReadData;
 	logic [31:0] WriteData, DataAdr;	
 	
-	assign syncReset = ~nSyncReset;
+	//---------------------------------------
+	//divisor del reloj
+	logic clk_1hz;
+
+	clk_divider #(
+		 .F_CLK(50_000_000),
+		 .F_OUT(3125000 )
+	) div_1hz (
+		 .clk     (clk),
+		 .reset   (~nreset),    // nreset en DE10-Lite es activo en bajo (0 al presionar)
+		 .clk_out (clk_1hz)
+	);
+
+	//assign leds[0] = clk_1hz;
+	
+	//assign syncReset = ~nSyncReset;
 	
 	// Instantiate Memory
-	mem mem(clk, syncReset, MemWrite, PCNext, DataAdr, WriteData, Instr, ReadData, switches, leds);
+	mem mem(clk_1hz, syncReset, MemWrite, PCNext, DataAdr, WriteData, Instr, ReadData, switches, leds);
 	
 	// Instantiate processor
 	//arm arm (clk, syncReset, PCNext, Instr, MemWrite, DataAdr, WriteData, ReadData);
 	//riscvsingle rvsingle(clk, reset, PC, Instr, MemWrite, DataAdr, WriteData, ReadData);
-	riscvsingle rvsingle(clk, syncReset, PCNext, Instr, MemWrite, DataAdr, WriteData, ReadData);
+	riscvsingle rvsingle(clk_1hz, syncReset, PCNext, Instr, MemWrite, DataAdr, WriteData, ReadData);
 	
 	// Create a synchronous reset, required by memory
-	flopr #(1) resetReg(clk, ~nreset, 1'b1, nSyncReset);
+	flopr #(1) resetReg(clk_1hz, ~nreset, 1'b1, nSyncReset);
 
 endmodule

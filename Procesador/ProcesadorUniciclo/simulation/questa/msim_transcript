@@ -12,166 +12,275 @@
 # 
 # vlog -sv -work work +incdir+D:/CosasUdeA/DIGITALES\ II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo {D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv}
 # Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 15:11:26 on Nov 18,2026
+# Start time: 14:18:04 on Nov 30,2026
 # vlog -reportprogress 300 -sv -work work "+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo" D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv 
 # -- Compiling module mem
 # 
 # Top level modules:
 # 	mem
-# End time: 15:11:27 on Nov 18,2026, Elapsed time: 0:00:01
+# End time: 14:18:04 on Nov 30,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # vlog -sv -work work +incdir+D:/CosasUdeA/DIGITALES\ II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo {D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/top.sv}
 # Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 15:11:27 on Nov 18,2026
+# Start time: 14:18:09 on Nov 30,2026
 # vlog -reportprogress 300 -sv -work work "+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo" D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/top.sv 
 # -- Compiling module top
 # 
 # Top level modules:
 # 	top
-# End time: 15:11:27 on Nov 18,2026, Elapsed time: 0:00:00
+# End time: 14:18:09 on Nov 30,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # vlog -sv -work work +incdir+D:/CosasUdeA/DIGITALES\ II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo {D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/regfile.sv}
 # Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 15:11:27 on Nov 18,2026
+# Start time: 14:18:09 on Nov 30,2026
 # vlog -reportprogress 300 -sv -work work "+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo" D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/regfile.sv 
 # -- Compiling module regfile
 # 
 # Top level modules:
 # 	regfile
-# End time: 15:11:27 on Nov 18,2026, Elapsed time: 0:00:00
+# End time: 14:18:09 on Nov 30,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # vlog -sv -work work +incdir+D:/CosasUdeA/DIGITALES\ II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo {D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mux2.sv}
 # Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 15:11:27 on Nov 18,2026
+# Start time: 14:18:09 on Nov 30,2026
 # vlog -reportprogress 300 -sv -work work "+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo" D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mux2.sv 
 # -- Compiling module mux2
 # 
 # Top level modules:
 # 	mux2
-# End time: 15:11:27 on Nov 18,2026, Elapsed time: 0:00:00
+# End time: 14:18:09 on Nov 30,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # vlog -sv -work work +incdir+D:/CosasUdeA/DIGITALES\ II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo {D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/flopr.sv}
 # Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 15:11:27 on Nov 18,2026
+# Start time: 14:18:09 on Nov 30,2026
 # vlog -reportprogress 300 -sv -work work "+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo" D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/flopr.sv 
 # -- Compiling module flopr
 # 
 # Top level modules:
 # 	flopr
-# End time: 15:11:27 on Nov 18,2026, Elapsed time: 0:00:00
+# End time: 14:18:09 on Nov 30,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # vlog -sv -work work +incdir+D:/CosasUdeA/DIGITALES\ II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo {D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/extend.sv}
 # Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 15:11:27 on Nov 18,2026
+# Start time: 14:18:09 on Nov 30,2026
 # vlog -reportprogress 300 -sv -work work "+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo" D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/extend.sv 
 # -- Compiling module extend
 # 
 # Top level modules:
 # 	extend
-# End time: 15:11:28 on Nov 18,2026, Elapsed time: 0:00:01
+# End time: 14:18:09 on Nov 30,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # vlog -sv -work work +incdir+D:/CosasUdeA/DIGITALES\ II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo {D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/datapath.sv}
 # Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 15:11:28 on Nov 18,2026
+# Start time: 14:18:10 on Nov 30,2026
 # vlog -reportprogress 300 -sv -work work "+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo" D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/datapath.sv 
 # -- Compiling module datapath
 # 
 # Top level modules:
 # 	datapath
-# End time: 15:11:28 on Nov 18,2026, Elapsed time: 0:00:00
+# End time: 14:18:10 on Nov 30,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # vlog -sv -work work +incdir+D:/CosasUdeA/DIGITALES\ II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo {D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/controller.sv}
 # Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 15:11:28 on Nov 18,2026
+# Start time: 14:18:10 on Nov 30,2026
 # vlog -reportprogress 300 -sv -work work "+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo" D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/controller.sv 
 # -- Compiling module controller
 # 
 # Top level modules:
 # 	controller
-# End time: 15:11:28 on Nov 18,2026, Elapsed time: 0:00:00
+# End time: 14:18:10 on Nov 30,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # vlog -sv -work work +incdir+D:/CosasUdeA/DIGITALES\ II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo {D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/alu.sv}
 # Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 15:11:28 on Nov 18,2026
+# Start time: 14:18:10 on Nov 30,2026
 # vlog -reportprogress 300 -sv -work work "+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo" D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/alu.sv 
 # -- Compiling module alu
 # 
 # Top level modules:
 # 	alu
-# End time: 15:11:28 on Nov 18,2026, Elapsed time: 0:00:00
+# End time: 14:18:10 on Nov 30,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # vlog -sv -work work +incdir+D:/CosasUdeA/DIGITALES\ II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo {D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/adder.sv}
 # Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 15:11:28 on Nov 18,2026
+# Start time: 14:18:10 on Nov 30,2026
 # vlog -reportprogress 300 -sv -work work "+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo" D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/adder.sv 
 # -- Compiling module adder
 # 
 # Top level modules:
 # 	adder
-# End time: 15:11:28 on Nov 18,2026, Elapsed time: 0:00:00
+# End time: 14:18:10 on Nov 30,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # vlog -sv -work work +incdir+D:/CosasUdeA/DIGITALES\ II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo {D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/riscvsingle.sv}
 # Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 15:11:31 on Nov 18,2026
+# Start time: 14:18:10 on Nov 30,2026
 # vlog -reportprogress 300 -sv -work work "+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo" D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/riscvsingle.sv 
 # -- Compiling module riscvsingle
 # 
 # Top level modules:
 # 	riscvsingle
-# End time: 15:11:31 on Nov 18,2026, Elapsed time: 0:00:00
+# End time: 14:18:10 on Nov 30,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # vlog -sv -work work +incdir+D:/CosasUdeA/DIGITALES\ II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo {D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/maindec.sv}
 # Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 15:11:31 on Nov 18,2026
+# Start time: 14:18:10 on Nov 30,2026
 # vlog -reportprogress 300 -sv -work work "+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo" D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/maindec.sv 
 # -- Compiling module maindec
 # 
 # Top level modules:
 # 	maindec
-# End time: 15:11:31 on Nov 18,2026, Elapsed time: 0:00:00
+# End time: 14:18:10 on Nov 30,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # vlog -sv -work work +incdir+D:/CosasUdeA/DIGITALES\ II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo {D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/aludec.sv}
 # Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 15:11:31 on Nov 18,2026
+# Start time: 14:18:11 on Nov 30,2026
 # vlog -reportprogress 300 -sv -work work "+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo" D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/aludec.sv 
 # -- Compiling module aludec
 # 
 # Top level modules:
 # 	aludec
-# End time: 15:11:31 on Nov 18,2026, Elapsed time: 0:00:00
+# End time: 14:18:11 on Nov 30,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # vlog -sv -work work +incdir+D:/CosasUdeA/DIGITALES\ II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo {D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mux3.sv}
 # Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 15:11:31 on Nov 18,2026
+# Start time: 14:18:11 on Nov 30,2026
 # vlog -reportprogress 300 -sv -work work "+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo" D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mux3.sv 
 # -- Compiling module mux3
 # 
 # Top level modules:
 # 	mux3
-# End time: 15:11:31 on Nov 18,2026, Elapsed time: 0:00:00
+# End time: 14:18:11 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+D:/CosasUdeA/DIGITALES\ II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo {D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_pkg.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 14:18:11 on Nov 30,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo" D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_pkg.sv 
+# -- Compiling package fpu_pkg
+# 
+# Top level modules:
+# 	--none--
+# End time: 14:18:11 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+D:/CosasUdeA/DIGITALES\ II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo {D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_unpack.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 14:18:11 on Nov 30,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo" D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_unpack.sv 
+# -- Compiling module fpu_unpack
+# 
+# Top level modules:
+# 	fpu_unpack
+# End time: 14:18:11 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+D:/CosasUdeA/DIGITALES\ II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo {D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fregfile.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 14:18:11 on Nov 30,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo" D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fregfile.sv 
+# -- Compiling module fregfile
+# 
+# Top level modules:
+# 	fregfile
+# End time: 14:18:11 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+D:/CosasUdeA/DIGITALES\ II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo {D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_alu.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 14:18:11 on Nov 30,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo" D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_alu.sv 
+# -- Compiling module fpu_alu
+# -- Importing package fpu_pkg
+# 
+# Top level modules:
+# 	fpu_alu
+# End time: 14:18:12 on Nov 30,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+D:/CosasUdeA/DIGITALES\ II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo {D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_i2f.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 14:18:12 on Nov 30,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo" D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_i2f.sv 
+# -- Compiling module fpu_i2f
+# -- Importing package fpu_pkg
+# 
+# Top level modules:
+# 	fpu_i2f
+# End time: 14:18:12 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+D:/CosasUdeA/DIGITALES\ II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo {D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_f2i.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 14:18:12 on Nov 30,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo" D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_f2i.sv 
+# -- Compiling module fpu_f2i
+# -- Importing package fpu_pkg
+# 
+# Top level modules:
+# 	fpu_f2i
+# End time: 14:18:12 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+D:/CosasUdeA/DIGITALES\ II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo {D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_mul.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 14:18:12 on Nov 30,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo" D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_mul.sv 
+# -- Compiling module fpu_mul
+# -- Importing package fpu_pkg
+# 
+# Top level modules:
+# 	fpu_mul
+# End time: 14:18:12 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+D:/CosasUdeA/DIGITALES\ II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo {D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_div.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 14:18:12 on Nov 30,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo" D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_div.sv 
+# -- Compiling module fpu_div
+# -- Importing package fpu_pkg
+# 
+# Top level modules:
+# 	fpu_div
+# End time: 14:18:12 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+D:/CosasUdeA/DIGITALES\ II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo {D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_add_sub.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 14:18:13 on Nov 30,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo" D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_add_sub.sv 
+# -- Compiling module fpu_add_sub
+# -- Importing package fpu_pkg
+# 
+# Top level modules:
+# 	fpu_add_sub
+# End time: 14:18:13 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+D:/CosasUdeA/DIGITALES\ II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo {D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpudec.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 14:18:13 on Nov 30,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo" D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpudec.sv 
+# -- Compiling module fpudec
+# -- Importing package fpu_pkg
+# 
+# Top level modules:
+# 	fpudec
+# End time: 14:18:13 on Nov 30,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # 
 vlog -reportprogress 300 -work work {D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/testbench_peripherals.sv}
 # Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 15:11:40 on Nov 18,2026
+# Start time: 14:18:17 on Nov 30,2026
 # vlog -reportprogress 300 -work work D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/testbench_peripherals.sv 
-# -- Compiling module testbench_peripherals
+# -- Compiling module tb_riscv_fpu
 # 
 # Top level modules:
-# 	testbench_peripherals
-# End time: 15:11:40 on Nov 18,2026, Elapsed time: 0:00:00
+# 	tb_riscv_fpu
+# End time: 14:18:17 on Nov 30,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
-vsim -gui -l msim_transcript work.testbench_peripherals -L altera_mf
-# vsim -gui -l msim_transcript work.testbench_peripherals -L altera_mf 
-# Start time: 15:12:01 on Nov 18,2026
+vsim -gui -l msim_transcript work.tb_riscv_fpu -L altera_mf
+# vsim -gui -l msim_transcript work.tb_riscv_fpu -L altera_mf 
+# Start time: 14:18:42 on Nov 30,2026
 # Loading sv_std.std
-# Loading work.testbench_peripherals
+# Loading work.tb_riscv_fpu
 # Loading work.top
 # Loading work.mem
 # Loading work.riscvsingle
 # Loading work.controller
 # Loading work.maindec
 # Loading work.aludec
+# Loading work.fpu_pkg
+# Loading work.fpudec
 # Loading work.datapath
 # Loading work.flopr
 # Loading work.adder
@@ -180,6 +289,14 @@ vsim -gui -l msim_transcript work.testbench_peripherals -L altera_mf
 # Loading work.extend
 # Loading work.mux2
 # Loading work.alu
+# Loading work.fregfile
+# Loading work.fpu_alu
+# Loading work.fpu_unpack
+# Loading work.fpu_add_sub
+# Loading work.fpu_mul
+# Loading work.fpu_div
+# Loading work.fpu_f2i
+# Loading work.fpu_i2f
 # Loading std.standard
 # Loading std.textio(body)
 # Loading ieee.std_logic_1164(body)
@@ -189,120 +306,332 @@ vsim -gui -l msim_transcript work.testbench_peripherals -L altera_mf
 # Loading altera_mf.altera_device_families(body)
 # Loading altera_mf.altsyncram(translated)
 # ** Warning: (vsim-8822) [TFMPC] - Missing Verilog connection for formal VHDL port 'wren_a'.
-#    Time: 0 ps  Iteration: 0  Instance: /testbench_peripherals/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
+#    Time: 0 ps  Iteration: 0  Instance: /tb_riscv_fpu/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
 # ** Warning: (vsim-8822) [TFMPC] - Missing Verilog connection for formal VHDL port 'rden_a'.
-#    Time: 0 ps  Iteration: 0  Instance: /testbench_peripherals/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
+#    Time: 0 ps  Iteration: 0  Instance: /tb_riscv_fpu/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
 # ** Warning: (vsim-8822) [TFMPC] - Missing Verilog connection for formal VHDL port 'rden_b'.
-#    Time: 0 ps  Iteration: 0  Instance: /testbench_peripherals/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
+#    Time: 0 ps  Iteration: 0  Instance: /tb_riscv_fpu/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
 # ** Warning: (vsim-8822) [TFMPC] - Missing Verilog connection for formal VHDL port 'data_a'.
-#    Time: 0 ps  Iteration: 0  Instance: /testbench_peripherals/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
+#    Time: 0 ps  Iteration: 0  Instance: /tb_riscv_fpu/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
 # ** Warning: (vsim-8822) [TFMPC] - Missing Verilog connection for formal VHDL port 'clocken0'.
-#    Time: 0 ps  Iteration: 0  Instance: /testbench_peripherals/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
+#    Time: 0 ps  Iteration: 0  Instance: /tb_riscv_fpu/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
 # ** Warning: (vsim-8822) [TFMPC] - Missing Verilog connection for formal VHDL port 'clocken1'.
-#    Time: 0 ps  Iteration: 0  Instance: /testbench_peripherals/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
+#    Time: 0 ps  Iteration: 0  Instance: /tb_riscv_fpu/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
 # ** Warning: (vsim-8822) [TFMPC] - Missing Verilog connection for formal VHDL port 'clocken2'.
-#    Time: 0 ps  Iteration: 0  Instance: /testbench_peripherals/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
+#    Time: 0 ps  Iteration: 0  Instance: /tb_riscv_fpu/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
 # ** Warning: (vsim-8822) [TFMPC] - Missing Verilog connection for formal VHDL port 'clocken3'.
-#    Time: 0 ps  Iteration: 0  Instance: /testbench_peripherals/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
+#    Time: 0 ps  Iteration: 0  Instance: /tb_riscv_fpu/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
 # ** Warning: (vsim-8822) [TFMPC] - Missing Verilog connection for formal VHDL port 'aclr0'.
-#    Time: 0 ps  Iteration: 0  Instance: /testbench_peripherals/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
+#    Time: 0 ps  Iteration: 0  Instance: /tb_riscv_fpu/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
 # ** Warning: (vsim-8822) [TFMPC] - Missing Verilog connection for formal VHDL port 'aclr1'.
-#    Time: 0 ps  Iteration: 0  Instance: /testbench_peripherals/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
+#    Time: 0 ps  Iteration: 0  Instance: /tb_riscv_fpu/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
 # ** Warning: (vsim-8822) [TFMPC] - Missing Verilog connection for formal VHDL port 'addressstall_a'.
-#    Time: 0 ps  Iteration: 0  Instance: /testbench_peripherals/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
+#    Time: 0 ps  Iteration: 0  Instance: /tb_riscv_fpu/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
 # ** Warning: (vsim-8822) [TFMPC] - Missing Verilog connection for formal VHDL port 'addressstall_b'.
-#    Time: 0 ps  Iteration: 0  Instance: /testbench_peripherals/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
+#    Time: 0 ps  Iteration: 0  Instance: /tb_riscv_fpu/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
 # ** Warning: (vsim-8822) [TFMPC] - Missing Verilog connection for formal VHDL port 'byteena_a'.
-#    Time: 0 ps  Iteration: 0  Instance: /testbench_peripherals/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
+#    Time: 0 ps  Iteration: 0  Instance: /tb_riscv_fpu/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
 # ** Warning: (vsim-8822) [TFMPC] - Missing Verilog connection for formal VHDL port 'byteena_b'.
-#    Time: 0 ps  Iteration: 0  Instance: /testbench_peripherals/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
+#    Time: 0 ps  Iteration: 0  Instance: /tb_riscv_fpu/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
 # ** Warning: (vsim-8822) [TFMPC] - Missing Verilog connection for formal VHDL port 'eccstatus'.
-#    Time: 0 ps  Iteration: 0  Instance: /testbench_peripherals/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
-add wave -position end  sim:/testbench_peripherals/dut/leds
-add wave -position 0  sim:/testbench_peripherals/dut/clk
-add wave -position end  sim:/testbench_peripherals/dut/PCNext
+#    Time: 0 ps  Iteration: 0  Instance: /tb_riscv_fpu/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
 run -all
+# -------------------------------------------------------------------------
+#  INICIANDO SIMULACION - PROCESADOR RISC-V...
+# [Tiempo 60000] Reset liberado. Ejecutando mem.mif...
+# [Tiempo 170000 | Ciclo 5] LEDs = 0x000 (0000000000) -> Inicio: LEDs apagados (0x000)
 # ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
-#    Time: 5 ps  Iteration: 2  Instance: /testbench_peripherals/dut/mem/u_mem
+#    Time: 220 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
 # ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
-#    Time: 5 ps  Iteration: 2  Instance: /testbench_peripherals/dut/mem/u_mem
+#    Time: 220 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
 # ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
-#    Time: 5 ps  Iteration: 2  Instance: /testbench_peripherals/dut/mem/u_mem
+#    Time: 220 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
 # ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
-#    Time: 5 ps  Iteration: 2  Instance: /testbench_peripherals/dut/mem/u_mem
+#    Time: 220 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# [Tiempo 310000 | Ciclo 12] LEDs = 0x001 (0000000001) -> OK Prueba 1: fmv.w.x y fmv.x.w
 # ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
-#    Time: 5 ps  Iteration: 3  Instance: /testbench_peripherals/dut/mem/u_mem
+#    Time: 380 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
 # ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
-#    Time: 5 ps  Iteration: 3  Instance: /testbench_peripherals/dut/mem/u_mem
+#    Time: 380 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
 # ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
-#    Time: 455 ps  Iteration: 2  Instance: /testbench_peripherals/dut/mem/u_mem
+#    Time: 380 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
 # ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
-#    Time: 455 ps  Iteration: 2  Instance: /testbench_peripherals/dut/mem/u_mem
+#    Time: 380 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
 # ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
-#    Time: 455 ps  Iteration: 2  Instance: /testbench_peripherals/dut/mem/u_mem
+#    Time: 380 ns  Iteration: 3  Instance: /tb_riscv_fpu/dut/mem/u_mem
 # ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
-#    Time: 455 ps  Iteration: 2  Instance: /testbench_peripherals/dut/mem/u_mem
-# ** Note: $stop    : D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/testbench_peripherals.sv(23)
-#    Time: 10095 ps  Iteration: 0  Instance: /testbench_peripherals
-# Break in Module testbench_peripherals at D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/testbench_peripherals.sv line 23
+#    Time: 380 ns  Iteration: 3  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# [Tiempo 470000 | Ciclo 20] LEDs = 0x003 (0000000011) -> OK Prueba 2: fcvt.s.w (+6 -> +6.0)
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 540 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 540 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 540 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 540 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 540 ns  Iteration: 3  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 540 ns  Iteration: 3  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 620 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 620 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 620 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 620 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# [Tiempo 630000 | Ciclo 28] LEDs = 0x007 (0000000111) -> OK Prueba 3: fcvt.s.w (-6 -> -6.0)
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 720 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 720 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 720 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 720 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# [Tiempo 730000 | Ciclo 33] LEDs = 0x00f (0000001111) -> OK Prueba 4: fcvt.w.s (+2.5 -> 2)
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 820 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 820 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 820 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 820 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# [Tiempo 830000 | Ciclo 38] LEDs = 0x01f (0000011111) -> OK Prueba 5: fcvt.w.s (-6.0 -> -6)
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 880 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 880 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 880 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 880 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 880 ns  Iteration: 3  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 880 ns  Iteration: 3  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 960 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 960 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 960 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 960 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# [Tiempo 970000 | Ciclo 45] LEDs = 0x03f (0000111111) -> OK Prueba 6: fadd.s (+2.5 + -6.0 = -3.5)
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 980 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 980 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 980 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 980 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 1060 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 1060 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 1060 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 1060 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# [Tiempo 1070000 | Ciclo 50] LEDs = 0x07f (0001111111) -> OK Prueba 7: fsub.s (+2.5 - 6.0 = -3.5)
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 1200 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 1200 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 1200 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 1200 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# [Tiempo 1210000 | Ciclo 57] LEDs = 0x0ff (0011111111) -> OK Prueba 8: fmul.s (+2.5 * -6.0 = -15.0)
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 1340 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 1340 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 1340 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 1340 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# [Tiempo 1350000 | Ciclo 64] LEDs = 0x1ff (0111111111) -> OK Prueba 9: fdiv.s (-15.0 / 6.0 = -2.5)
+# [Tiempo 1450000 | Ciclo 69] LEDs = 0x3ff (1111111111) -> OK Prueba 10: fadd.s (+2.5 + -2.5 = 0.0) [COMPLETO]
+# -------------------------------------------------------------------------
+#  BIEN! TODAS LAS 10 PRUEBAS RV32F APROBADAS EN EL CICLO 70 (1490000)
+#         LEDs = 0x3FF (10'b1111111111).
+# -------------------------------------------------------------------------
+# ** Note: $stop    : D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/testbench_peripherals.sv(86)
+#    Time: 1490 ns  Iteration: 1  Instance: /tb_riscv_fpu
+# Break in Module tb_riscv_fpu at D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/testbench_peripherals.sv line 86
+add wave -position end  sim:/tb_riscv_fpu/leds
 restart
 # ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
 # ** Warning: (vsim-8822) [TFMPC] - Missing Verilog connection for formal VHDL port 'wren_a'.
-#    Time: 0 ps  Iteration: 0  Instance: /testbench_peripherals/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
+#    Time: 0 ps  Iteration: 0  Instance: /tb_riscv_fpu/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
 # ** Warning: (vsim-8822) [TFMPC] - Missing Verilog connection for formal VHDL port 'rden_a'.
-#    Time: 0 ps  Iteration: 0  Instance: /testbench_peripherals/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
+#    Time: 0 ps  Iteration: 0  Instance: /tb_riscv_fpu/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
 # ** Warning: (vsim-8822) [TFMPC] - Missing Verilog connection for formal VHDL port 'rden_b'.
-#    Time: 0 ps  Iteration: 0  Instance: /testbench_peripherals/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
+#    Time: 0 ps  Iteration: 0  Instance: /tb_riscv_fpu/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
 # ** Warning: (vsim-8822) [TFMPC] - Missing Verilog connection for formal VHDL port 'data_a'.
-#    Time: 0 ps  Iteration: 0  Instance: /testbench_peripherals/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
+#    Time: 0 ps  Iteration: 0  Instance: /tb_riscv_fpu/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
 # ** Warning: (vsim-8822) [TFMPC] - Missing Verilog connection for formal VHDL port 'clocken0'.
-#    Time: 0 ps  Iteration: 0  Instance: /testbench_peripherals/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
+#    Time: 0 ps  Iteration: 0  Instance: /tb_riscv_fpu/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
 # ** Warning: (vsim-8822) [TFMPC] - Missing Verilog connection for formal VHDL port 'clocken1'.
-#    Time: 0 ps  Iteration: 0  Instance: /testbench_peripherals/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
+#    Time: 0 ps  Iteration: 0  Instance: /tb_riscv_fpu/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
 # ** Warning: (vsim-8822) [TFMPC] - Missing Verilog connection for formal VHDL port 'clocken2'.
-#    Time: 0 ps  Iteration: 0  Instance: /testbench_peripherals/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
+#    Time: 0 ps  Iteration: 0  Instance: /tb_riscv_fpu/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
 # ** Warning: (vsim-8822) [TFMPC] - Missing Verilog connection for formal VHDL port 'clocken3'.
-#    Time: 0 ps  Iteration: 0  Instance: /testbench_peripherals/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
+#    Time: 0 ps  Iteration: 0  Instance: /tb_riscv_fpu/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
 # ** Warning: (vsim-8822) [TFMPC] - Missing Verilog connection for formal VHDL port 'aclr0'.
-#    Time: 0 ps  Iteration: 0  Instance: /testbench_peripherals/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
+#    Time: 0 ps  Iteration: 0  Instance: /tb_riscv_fpu/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
 # ** Warning: (vsim-8822) [TFMPC] - Missing Verilog connection for formal VHDL port 'aclr1'.
-#    Time: 0 ps  Iteration: 0  Instance: /testbench_peripherals/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
+#    Time: 0 ps  Iteration: 0  Instance: /tb_riscv_fpu/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
 # ** Warning: (vsim-8822) [TFMPC] - Missing Verilog connection for formal VHDL port 'addressstall_a'.
-#    Time: 0 ps  Iteration: 0  Instance: /testbench_peripherals/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
+#    Time: 0 ps  Iteration: 0  Instance: /tb_riscv_fpu/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
 # ** Warning: (vsim-8822) [TFMPC] - Missing Verilog connection for formal VHDL port 'addressstall_b'.
-#    Time: 0 ps  Iteration: 0  Instance: /testbench_peripherals/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
+#    Time: 0 ps  Iteration: 0  Instance: /tb_riscv_fpu/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
 # ** Warning: (vsim-8822) [TFMPC] - Missing Verilog connection for formal VHDL port 'byteena_a'.
-#    Time: 0 ps  Iteration: 0  Instance: /testbench_peripherals/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
+#    Time: 0 ps  Iteration: 0  Instance: /tb_riscv_fpu/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
 # ** Warning: (vsim-8822) [TFMPC] - Missing Verilog connection for formal VHDL port 'byteena_b'.
-#    Time: 0 ps  Iteration: 0  Instance: /testbench_peripherals/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
+#    Time: 0 ps  Iteration: 0  Instance: /tb_riscv_fpu/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
 # ** Warning: (vsim-8822) [TFMPC] - Missing Verilog connection for formal VHDL port 'eccstatus'.
-#    Time: 0 ps  Iteration: 0  Instance: /testbench_peripherals/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
+#    Time: 0 ps  Iteration: 0  Instance: /tb_riscv_fpu/dut/mem/u_mem File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 25
 run -all
 # GetModuleFileName: The specified module could not be found.
 # 
 # 
+# -------------------------------------------------------------------------
+#  INICIANDO SIMULACION - PROCESADOR RISC-V...
+# [Tiempo 60000] Reset liberado. Ejecutando mem.mif...
+# [Tiempo 170000 | Ciclo 5] LEDs = 0x000 (0000000000) -> Inicio: LEDs apagados (0x000)
 # ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
-#    Time: 5 ps  Iteration: 2  Instance: /testbench_peripherals/dut/mem/u_mem
+#    Time: 220 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
 # ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
-#    Time: 5 ps  Iteration: 2  Instance: /testbench_peripherals/dut/mem/u_mem
+#    Time: 220 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
 # ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
-#    Time: 5 ps  Iteration: 2  Instance: /testbench_peripherals/dut/mem/u_mem
+#    Time: 220 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
 # ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
-#    Time: 5 ps  Iteration: 2  Instance: /testbench_peripherals/dut/mem/u_mem
+#    Time: 220 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# [Tiempo 310000 | Ciclo 12] LEDs = 0x001 (0000000001) -> OK Prueba 1: fmv.w.x y fmv.x.w
 # ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
-#    Time: 5 ps  Iteration: 3  Instance: /testbench_peripherals/dut/mem/u_mem
+#    Time: 380 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
 # ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
-#    Time: 5 ps  Iteration: 3  Instance: /testbench_peripherals/dut/mem/u_mem
+#    Time: 380 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
 # ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
-#    Time: 455 ps  Iteration: 2  Instance: /testbench_peripherals/dut/mem/u_mem
+#    Time: 380 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
 # ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
-#    Time: 455 ps  Iteration: 2  Instance: /testbench_peripherals/dut/mem/u_mem
+#    Time: 380 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
 # ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
-#    Time: 455 ps  Iteration: 2  Instance: /testbench_peripherals/dut/mem/u_mem
+#    Time: 380 ns  Iteration: 3  Instance: /tb_riscv_fpu/dut/mem/u_mem
 # ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
-#    Time: 455 ps  Iteration: 2  Instance: /testbench_peripherals/dut/mem/u_mem
-# ** Note: $stop    : D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/testbench_peripherals.sv(23)
-#    Time: 10095 ps  Iteration: 0  Instance: /testbench_peripherals
-# Break in Module testbench_peripherals at D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/testbench_peripherals.sv line 23
-# End time: 15:46:54 on Nov 18,2026, Elapsed time: 0:34:53
-# Errors: 0, Warnings: 25
+#    Time: 380 ns  Iteration: 3  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# [Tiempo 470000 | Ciclo 20] LEDs = 0x003 (0000000011) -> OK Prueba 2: fcvt.s.w (+6 -> +6.0)
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 540 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 540 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 540 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 540 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 540 ns  Iteration: 3  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 540 ns  Iteration: 3  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 620 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 620 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 620 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 620 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# [Tiempo 630000 | Ciclo 28] LEDs = 0x007 (0000000111) -> OK Prueba 3: fcvt.s.w (-6 -> -6.0)
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 720 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 720 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 720 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 720 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# [Tiempo 730000 | Ciclo 33] LEDs = 0x00f (0000001111) -> OK Prueba 4: fcvt.w.s (+2.5 -> 2)
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 820 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 820 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 820 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 820 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# [Tiempo 830000 | Ciclo 38] LEDs = 0x01f (0000011111) -> OK Prueba 5: fcvt.w.s (-6.0 -> -6)
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 880 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 880 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 880 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 880 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 880 ns  Iteration: 3  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 880 ns  Iteration: 3  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 960 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 960 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 960 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 960 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# [Tiempo 970000 | Ciclo 45] LEDs = 0x03f (0000111111) -> OK Prueba 6: fadd.s (+2.5 + -6.0 = -3.5)
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 980 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 980 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 980 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 980 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 1060 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 1060 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 1060 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 1060 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# [Tiempo 1070000 | Ciclo 50] LEDs = 0x07f (0001111111) -> OK Prueba 7: fsub.s (+2.5 - 6.0 = -3.5)
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 1200 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 1200 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 1200 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 1200 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# [Tiempo 1210000 | Ciclo 57] LEDs = 0x0ff (0011111111) -> OK Prueba 8: fmul.s (+2.5 * -6.0 = -15.0)
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 1320 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 1320 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 1320 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 1320 ns  Iteration: 2  Instance: /tb_riscv_fpu/dut/mem/u_mem
+# [Tiempo 1430000 | Ciclo 68] LEDs = 0x2ff (1011111111) -> ADVERTENCIA: Se salto un bit (alguna prueba intermedia fallo)
+# -------------------------------------------------------------------------
+#  [FIN] Se alcanzaron 2000 ciclos. Valor final en LEDs = 0x2ff (1011111111)
+# -------------------------------------------------------------------------
+# A time value could not be extracted from the current line
+# A time value could not be extracted from the current line
+# A time value could not be extracted from the current line
+# A time value could not be extracted from the current line
+# A time value could not be extracted from the current line
+# Break key hit
+# Simulation stop requested.
+# End time: 16:37:36 on Nov 30,2026, Elapsed time: 2:18:54
+# Errors: 0, Warnings: 69
