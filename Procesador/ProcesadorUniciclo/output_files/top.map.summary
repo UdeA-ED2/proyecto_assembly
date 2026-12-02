@@ -1,15 +1,15 @@
-Analysis & Synthesis Status : Successful - Mon Nov 30 15:58:14 2026
+Analysis & Synthesis Status : Successful - Wed Dec  2 12:44:32 2026
 Quartus Prime Version : 23.1std.1 Build 993 05/14/2024 SC Lite Edition
 Revision Name : top
 Top-level Entity Name : top
 Family : MAX 10
-Total logic elements : 8,923
-    Total combinational functions : 6,939
-    Dedicated logic registers : 2,094
-Total registers : 2094
-Total pins : 22
+Total logic elements : 9,134
+    Total combinational functions : 7,149
+    Dedicated logic registers : 2,185
+Total registers : 2185
+Total pins : 41
 Total virtual pins : 0
-Total memory bits : 32,768
+Total memory bits : 131,072
 Embedded Multiplier 9-bit elements : 7
 Total PLLs : 0
 UFM blocks : 0

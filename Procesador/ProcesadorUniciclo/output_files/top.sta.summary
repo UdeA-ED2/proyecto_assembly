@@ -3,19 +3,27 @@ Timing Analyzer Summary
 ------------------------------------------------------------
 
 Type  : Slow 1200mV 85C Model Setup 'clk_divider:div_1hz|clk_out'
-Slack : -202.942
-TNS   : -295980.598
+Slack : -210.738
+TNS   : -309400.272
 
 Type  : Slow 1200mV 85C Model Setup 'clk'
-Slack : -1.945
-TNS   : -2.104
-
-Type  : Slow 1200mV 85C Model Hold 'clk'
-Slack : 0.347
-TNS   : 0.000
+Slack : -2.027
+TNS   : -2.349
 
 Type  : Slow 1200mV 85C Model Hold 'clk_divider:div_1hz|clk_out'
-Slack : 1.275
+Slack : 0.341
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Hold 'clk'
+Slack : 0.344
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Recovery 'clk_divider:div_1hz|clk_out'
+Slack : -0.898
+TNS   : -16.351
+
+Type  : Slow 1200mV 85C Model Removal 'clk_divider:div_1hz|clk_out'
+Slack : 0.949
 TNS   : 0.000
 
 Type  : Slow 1200mV 85C Model Minimum Pulse Width 'clk'
@@ -24,22 +32,30 @@ TNS   : -8.612
 
 Type  : Slow 1200mV 85C Model Minimum Pulse Width 'clk_divider:div_1hz|clk_out'
 Slack : -2.422
-TNS   : -2971.022
+TNS   : -3214.951
 
 Type  : Slow 1200mV 0C Model Setup 'clk_divider:div_1hz|clk_out'
-Slack : -183.874
-TNS   : -268772.747
+Slack : -191.084
+TNS   : -281180.830
 
 Type  : Slow 1200mV 0C Model Setup 'clk'
-Slack : -1.726
-TNS   : -1.765
-
-Type  : Slow 1200mV 0C Model Hold 'clk'
-Slack : 0.312
-TNS   : 0.000
+Slack : -1.801
+TNS   : -1.919
 
 Type  : Slow 1200mV 0C Model Hold 'clk_divider:div_1hz|clk_out'
-Slack : 1.186
+Slack : 0.305
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Hold 'clk'
+Slack : 0.309
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Recovery 'clk_divider:div_1hz|clk_out'
+Slack : -0.758
+TNS   : -12.871
+
+Type  : Slow 1200mV 0C Model Removal 'clk_divider:div_1hz|clk_out'
+Slack : 0.837
 TNS   : 0.000
 
 Type  : Slow 1200mV 0C Model Minimum Pulse Width 'clk'
@@ -48,30 +64,38 @@ TNS   : -8.612
 
 Type  : Slow 1200mV 0C Model Minimum Pulse Width 'clk_divider:div_1hz|clk_out'
 Slack : -2.333
-TNS   : -2969.598
+TNS   : -3209.255
 
 Type  : Fast 1200mV 0C Model Setup 'clk_divider:div_1hz|clk_out'
-Slack : -83.968
-TNS   : -122796.077
+Slack : -88.295
+TNS   : -129929.438
 
 Type  : Fast 1200mV 0C Model Setup 'clk'
-Slack : -0.585
-TNS   : -0.585
-
-Type  : Fast 1200mV 0C Model Hold 'clk'
-Slack : 0.152
-TNS   : 0.000
+Slack : -0.603
+TNS   : -0.603
 
 Type  : Fast 1200mV 0C Model Hold 'clk_divider:div_1hz|clk_out'
-Slack : 0.496
+Slack : 0.148
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Hold 'clk'
+Slack : 0.150
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Recovery 'clk_divider:div_1hz|clk_out'
+Slack : 0.100
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Removal 'clk_divider:div_1hz|clk_out'
+Slack : 0.401
 TNS   : 0.000
 
 Type  : Fast 1200mV 0C Model Minimum Pulse Width 'clk'
 Slack : -3.000
-TNS   : -7.684
+TNS   : -7.656
 
 Type  : Fast 1200mV 0C Model Minimum Pulse Width 'clk_divider:div_1hz|clk_out'
 Slack : -1.000
-TNS   : -2106.000
+TNS   : -2245.000
 
 ------------------------------------------------------------

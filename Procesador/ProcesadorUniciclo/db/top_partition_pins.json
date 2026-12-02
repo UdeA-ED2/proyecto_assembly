@@ -44,7 +44,75 @@
 					"strict" : false
 				},
 				{
-					"name" : "switches[0]",
+					"name" : "keypad_cols[0]",
+					"strict" : false
+				},
+				{
+					"name" : "keypad_cols[1]",
+					"strict" : false
+				},
+				{
+					"name" : "keypad_cols[2]",
+					"strict" : false
+				},
+				{
+					"name" : "keypad_cols[3]",
+					"strict" : false
+				},
+				{
+					"name" : "lcd_rs",
+					"strict" : false
+				},
+				{
+					"name" : "lcd_e",
+					"strict" : false
+				},
+				{
+					"name" : "lcd_db[0]",
+					"strict" : false
+				},
+				{
+					"name" : "lcd_db[1]",
+					"strict" : false
+				},
+				{
+					"name" : "lcd_db[2]",
+					"strict" : false
+				},
+				{
+					"name" : "lcd_db[3]",
+					"strict" : false
+				},
+				{
+					"name" : "lcd_db[4]",
+					"strict" : false
+				},
+				{
+					"name" : "lcd_db[5]",
+					"strict" : false
+				},
+				{
+					"name" : "lcd_db[6]",
+					"strict" : false
+				},
+				{
+					"name" : "lcd_db[7]",
+					"strict" : false
+				},
+				{
+					"name" : "keypad_rows[3]",
+					"strict" : false
+				},
+				{
+					"name" : "keypad_rows[0]",
+					"strict" : false
+				},
+				{
+					"name" : "keypad_rows[1]",
+					"strict" : false
+				},
+				{
+					"name" : "keypad_rows[2]",
 					"strict" : false
 				},
 				{
@@ -52,7 +120,19 @@
 					"strict" : false
 				},
 				{
+					"name" : "switches[0]",
+					"strict" : false
+				},
+				{
 					"name" : "clk",
+					"strict" : false
+				},
+				{
+					"name" : "switches[9]",
+					"strict" : false
+				},
+				{
+					"name" : "switches[8]",
 					"strict" : false
 				},
 				{
@@ -81,14 +161,6 @@
 				},
 				{
 					"name" : "switches[1]",
-					"strict" : false
-				},
-				{
-					"name" : "switches[9]",
-					"strict" : false
-				},
-				{
-					"name" : "switches[8]",
 					"strict" : false
 				}
 			]

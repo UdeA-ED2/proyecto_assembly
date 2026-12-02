@@ -1,5 +1,5 @@
 Analysis & Synthesis report for top
-Mon Nov 30 15:58:14 2026
+Wed Dec  2 12:44:33 2026
 Quartus Prime Version 23.1std.1 Build 993 05/14/2024 SC Lite Edition
 
 
@@ -15,31 +15,36 @@ Quartus Prime Version 23.1std.1 Build 993 05/14/2024 SC Lite Edition
   7. Analysis & Synthesis Resource Utilization by Entity
   8. Analysis & Synthesis RAM Summary
   9. Analysis & Synthesis DSP Block Usage Summary
- 10. General Register Statistics
- 11. Multiplexer Restructuring Statistics (Restructuring Performed)
- 12. Source assignments for mem:mem|altsyncram:u_mem|altsyncram_vlt:auto_generated
- 13. Parameter Settings for User Entity Instance: clk_divider:div_1hz
- 14. Parameter Settings for User Entity Instance: mem:mem
- 15. Parameter Settings for User Entity Instance: mem:mem|altsyncram:u_mem
- 16. Parameter Settings for User Entity Instance: riscvsingle:rvsingle|datapath:dp|flopr:pcreg
- 17. Parameter Settings for User Entity Instance: riscvsingle:rvsingle|datapath:dp|mux3:pcmux
- 18. Parameter Settings for User Entity Instance: riscvsingle:rvsingle|datapath:dp|mux2:srcbmux
- 19. Parameter Settings for User Entity Instance: riscvsingle:rvsingle|datapath:dp|mux2:fpusrcamux
- 20. Parameter Settings for User Entity Instance: riscvsingle:rvsingle|datapath:dp|mux2:fresultmux
- 21. Parameter Settings for User Entity Instance: flopr:resetReg
- 22. Parameter Settings for Inferred Entity Instance: riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_mul:u_mul|lpm_mult:Mult0
- 23. Parameter Settings for Inferred Entity Instance: riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_div:u_div|lpm_divide:Div0
- 24. altsyncram Parameter Settings by Entity Instance
- 25. lpm_mult Parameter Settings by Entity Instance
- 26. Port Connectivity Checks: "flopr:resetReg"
- 27. Port Connectivity Checks: "riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_unpack:u_unpack_b"
- 28. Port Connectivity Checks: "riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_unpack:u_unpack_a"
- 29. Port Connectivity Checks: "riscvsingle:rvsingle|datapath:dp|adder:pcadd4"
- 30. Port Connectivity Checks: "riscvsingle:rvsingle|controller:c"
- 31. Post-Synthesis Netlist Statistics for Top Partition
- 32. Elapsed Time Per Partition
- 33. Analysis & Synthesis Messages
- 34. Analysis & Synthesis Suppressed Messages
+ 10. State Machine - |top|lcd_ctrl:u_lcd|next_after_send
+ 11. State Machine - |top|lcd_ctrl:u_lcd|state
+ 12. Registers Removed During Synthesis
+ 13. General Register Statistics
+ 14. Multiplexer Restructuring Statistics (Restructuring Performed)
+ 15. Source assignments for mem:mem|altsyncram:u_mem|altsyncram_3mt:auto_generated
+ 16. Parameter Settings for User Entity Instance: clk_divider:div_1hz
+ 17. Parameter Settings for User Entity Instance: mem:mem
+ 18. Parameter Settings for User Entity Instance: mem:mem|altsyncram:u_mem
+ 19. Parameter Settings for User Entity Instance: riscvsingle:rvsingle|datapath:dp|flopr:pcreg
+ 20. Parameter Settings for User Entity Instance: riscvsingle:rvsingle|datapath:dp|mux3:pcmux
+ 21. Parameter Settings for User Entity Instance: riscvsingle:rvsingle|datapath:dp|mux2:srcbmux
+ 22. Parameter Settings for User Entity Instance: riscvsingle:rvsingle|datapath:dp|mux2:fpusrcamux
+ 23. Parameter Settings for User Entity Instance: riscvsingle:rvsingle|datapath:dp|mux2:fresultmux
+ 24. Parameter Settings for User Entity Instance: keypad_ctrl:u_keypad
+ 25. Parameter Settings for User Entity Instance: lcd_ctrl:u_lcd
+ 26. Parameter Settings for User Entity Instance: flopr:resetReg
+ 27. Parameter Settings for Inferred Entity Instance: riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_mul:u_mul|lpm_mult:Mult0
+ 28. Parameter Settings for Inferred Entity Instance: riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_div:u_div|lpm_divide:Div0
+ 29. altsyncram Parameter Settings by Entity Instance
+ 30. lpm_mult Parameter Settings by Entity Instance
+ 31. Port Connectivity Checks: "flopr:resetReg"
+ 32. Port Connectivity Checks: "riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_unpack:u_unpack_b"
+ 33. Port Connectivity Checks: "riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_unpack:u_unpack_a"
+ 34. Port Connectivity Checks: "riscvsingle:rvsingle|datapath:dp|adder:pcadd4"
+ 35. Port Connectivity Checks: "riscvsingle:rvsingle|controller:c"
+ 36. Post-Synthesis Netlist Statistics for Top Partition
+ 37. Elapsed Time Per Partition
+ 38. Analysis & Synthesis Messages
+ 39. Analysis & Synthesis Suppressed Messages
 
 
 
@@ -66,18 +71,18 @@ https://fpgasoftware.intel.com/eula.
 +-------------------------------------------------------------------------------------+
 ; Analysis & Synthesis Summary                                                        ;
 +------------------------------------+------------------------------------------------+
-; Analysis & Synthesis Status        ; Successful - Mon Nov 30 15:58:14 2026          ;
+; Analysis & Synthesis Status        ; Successful - Wed Dec  2 12:44:32 2026          ;
 ; Quartus Prime Version              ; 23.1std.1 Build 993 05/14/2024 SC Lite Edition ;
 ; Revision Name                      ; top                                            ;
 ; Top-level Entity Name              ; top                                            ;
 ; Family                             ; MAX 10                                         ;
-; Total logic elements               ; 8,923                                          ;
-;     Total combinational functions  ; 6,939                                          ;
-;     Dedicated logic registers      ; 2,094                                          ;
-; Total registers                    ; 2094                                           ;
-; Total pins                         ; 22                                             ;
+; Total logic elements               ; 9,134                                          ;
+;     Total combinational functions  ; 7,149                                          ;
+;     Dedicated logic registers      ; 2,185                                          ;
+; Total registers                    ; 2185                                           ;
+; Total pins                         ; 41                                             ;
 ; Total virtual pins                 ; 0                                              ;
-; Total memory bits                  ; 32,768                                         ;
+; Total memory bits                  ; 131,072                                        ;
 ; Embedded Multiplier 9-bit elements ; 7                                              ;
 ; Total PLLs                         ; 0                                              ;
 ; UFM blocks                         ; 0                                              ;
@@ -190,7 +195,8 @@ https://fpgasoftware.intel.com/eula.
 ;     Processor 5            ;   0.1%      ;
 ;     Processor 6            ;   0.1%      ;
 ;     Processor 7            ;   0.1%      ;
-;     Processors 8-10        ;   0.1%      ;
+;     Processor 8            ;   0.1%      ;
+;     Processors 9-10        ;   0.1%      ;
 +----------------------------+-------------+
 
 
@@ -224,6 +230,8 @@ https://fpgasoftware.intel.com/eula.
 ; fregfile.sv                      ; yes             ; User SystemVerilog HDL File            ; D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fregfile.sv                ;         ;
 ; fpudec.sv                        ; yes             ; User SystemVerilog HDL File            ; D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpudec.sv                  ;         ;
 ; clk_divider.sv                   ; yes             ; User SystemVerilog HDL File            ; D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/clk_divider.sv             ;         ;
+; keypad_ctrl.sv                   ; yes             ; User SystemVerilog HDL File            ; D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/keypad_ctrl.sv             ;         ;
+; lcd_ctrl.sv                      ; yes             ; User SystemVerilog HDL File            ; D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/lcd_ctrl.sv                ;         ;
 ; altsyncram.tdf                   ; yes             ; Megafunction                           ; c:/intelfpga_lite/23.1std/quartus/libraries/megafunctions/altsyncram.tdf                                   ;         ;
 ; stratix_ram_block.inc            ; yes             ; Megafunction                           ; c:/intelfpga_lite/23.1std/quartus/libraries/megafunctions/stratix_ram_block.inc                            ;         ;
 ; lpm_mux.inc                      ; yes             ; Megafunction                           ; c:/intelfpga_lite/23.1std/quartus/libraries/megafunctions/lpm_mux.inc                                      ;         ;
@@ -233,7 +241,7 @@ https://fpgasoftware.intel.com/eula.
 ; altrom.inc                       ; yes             ; Megafunction                           ; c:/intelfpga_lite/23.1std/quartus/libraries/megafunctions/altrom.inc                                       ;         ;
 ; altram.inc                       ; yes             ; Megafunction                           ; c:/intelfpga_lite/23.1std/quartus/libraries/megafunctions/altram.inc                                       ;         ;
 ; altdpram.inc                     ; yes             ; Megafunction                           ; c:/intelfpga_lite/23.1std/quartus/libraries/megafunctions/altdpram.inc                                     ;         ;
-; db/altsyncram_vlt.tdf            ; yes             ; Auto-Generated Megafunction            ; D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/db/altsyncram_vlt.tdf      ;         ;
+; db/altsyncram_3mt.tdf            ; yes             ; Auto-Generated Megafunction            ; D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/db/altsyncram_3mt.tdf      ;         ;
 ; mem.mif                          ; yes             ; Auto-Found Memory Initialization File  ; D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.mif                    ;         ;
 ; lpm_mult.tdf                     ; yes             ; Megafunction                           ; c:/intelfpga_lite/23.1std/quartus/libraries/megafunctions/lpm_mult.tdf                                     ;         ;
 ; lpm_add_sub.inc                  ; yes             ; Megafunction                           ; c:/intelfpga_lite/23.1std/quartus/libraries/megafunctions/lpm_add_sub.inc                                  ;         ;
@@ -257,31 +265,31 @@ https://fpgasoftware.intel.com/eula.
 +---------------------------------------------+-----------------------------+
 ; Resource                                    ; Usage                       ;
 +---------------------------------------------+-----------------------------+
-; Estimated Total logic elements              ; 8,923                       ;
+; Estimated Total logic elements              ; 9,134                       ;
 ;                                             ;                             ;
-; Total combinational functions               ; 6939                        ;
+; Total combinational functions               ; 7149                        ;
 ; Logic element usage by number of LUT inputs ;                             ;
-;     -- 4 input functions                    ; 4215                        ;
-;     -- 3 input functions                    ; 2316                        ;
-;     -- <=2 input functions                  ; 408                         ;
+;     -- 4 input functions                    ; 4379                        ;
+;     -- 3 input functions                    ; 2351                        ;
+;     -- <=2 input functions                  ; 419                         ;
 ;                                             ;                             ;
 ; Logic elements by mode                      ;                             ;
-;     -- normal mode                          ; 5685                        ;
-;     -- arithmetic mode                      ; 1254                        ;
+;     -- normal mode                          ; 5842                        ;
+;     -- arithmetic mode                      ; 1307                        ;
 ;                                             ;                             ;
-; Total registers                             ; 2094                        ;
-;     -- Dedicated logic registers            ; 2094                        ;
+; Total registers                             ; 2185                        ;
+;     -- Dedicated logic registers            ; 2185                        ;
 ;     -- I/O registers                        ; 0                           ;
 ;                                             ;                             ;
-; I/O pins                                    ; 22                          ;
-; Total memory bits                           ; 32768                       ;
+; I/O pins                                    ; 41                          ;
+; Total memory bits                           ; 131072                      ;
 ;                                             ;                             ;
 ; Embedded Multiplier 9-bit elements          ; 7                           ;
 ;                                             ;                             ;
 ; Maximum fan-out node                        ; clk_divider:div_1hz|clk_out ;
-; Maximum fan-out                             ; 2123                        ;
-; Total fan-out                               ; 31665                       ;
-; Average fan-out                             ; 3.47                        ;
+; Maximum fan-out                             ; 2214                        ;
+; Total fan-out                               ; 32940                       ;
+; Average fan-out                             ; 3.48                        ;
 +---------------------------------------------+-----------------------------+
 
 
@@ -290,54 +298,57 @@ https://fpgasoftware.intel.com/eula.
 +----------------------------------------------------+---------------------+---------------------------+-------------+------------+--------------+---------+-----------+------+--------------+------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------+--------------+
 ; Compilation Hierarchy Node                         ; Combinational ALUTs ; Dedicated Logic Registers ; Memory Bits ; UFM Blocks ; DSP Elements ; DSP 9x9 ; DSP 18x18 ; Pins ; Virtual Pins ; ADC blocks ; Full Hierarchy Name                                                                                                                                                                   ; Entity Name         ; Library Name ;
 +----------------------------------------------------+---------------------+---------------------------+-------------+------------+--------------+---------+-----------+------+--------------+------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------+--------------+
-; |top                                               ; 6939 (0)            ; 2094 (0)                  ; 32768       ; 0          ; 7            ; 1       ; 3         ; 22   ; 0            ; 0          ; |top                                                                                                                                                                                  ; top                 ; work         ;
+; |top                                               ; 7149 (0)            ; 2185 (0)                  ; 131072      ; 0          ; 7            ; 1       ; 3         ; 41   ; 0            ; 0          ; |top                                                                                                                                                                                  ; top                 ; work         ;
 ;    |clk_divider:div_1hz|                           ; 5 (5)               ; 4 (4)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|clk_divider:div_1hz                                                                                                                                                              ; clk_divider         ; work         ;
-;    |mem:mem|                                       ; 14 (14)             ; 10 (10)                   ; 32768       ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|mem:mem                                                                                                                                                                          ; mem                 ; work         ;
-;       |altsyncram:u_mem|                           ; 0 (0)               ; 0 (0)                     ; 32768       ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|mem:mem|altsyncram:u_mem                                                                                                                                                         ; altsyncram          ; work         ;
-;          |altsyncram_vlt:auto_generated|           ; 0 (0)               ; 0 (0)                     ; 32768       ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|mem:mem|altsyncram:u_mem|altsyncram_vlt:auto_generated                                                                                                                           ; altsyncram_vlt      ; work         ;
-;    |riscvsingle:rvsingle|                          ; 6920 (0)            ; 2080 (0)                  ; 0           ; 0          ; 7            ; 1       ; 3         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle                                                                                                                                                             ; riscvsingle         ; work         ;
-;       |controller:c|                               ; 43 (17)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|controller:c                                                                                                                                                ; controller          ; work         ;
-;          |aludec:ad|                               ; 3 (3)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|controller:c|aludec:ad                                                                                                                                      ; aludec              ; work         ;
-;          |fpudec:fd|                               ; 17 (17)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|controller:c|fpudec:fd                                                                                                                                      ; fpudec              ; work         ;
-;          |maindec:md|                              ; 6 (6)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|controller:c|maindec:md                                                                                                                                     ; maindec             ; work         ;
-;       |datapath:dp|                                ; 6877 (121)          ; 2080 (0)                  ; 0           ; 0          ; 7            ; 1       ; 3         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|datapath:dp                                                                                                                                                 ; datapath            ; work         ;
+;    |flopr:resetReg|                                ; 0 (0)               ; 1 (1)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|flopr:resetReg                                                                                                                                                                   ; flopr               ; work         ;
+;    |keypad_ctrl:u_keypad|                          ; 82 (82)             ; 46 (46)                   ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|keypad_ctrl:u_keypad                                                                                                                                                             ; keypad_ctrl         ; work         ;
+;    |lcd_ctrl:u_lcd|                                ; 88 (88)             ; 44 (44)                   ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|lcd_ctrl:u_lcd                                                                                                                                                                   ; lcd_ctrl            ; work         ;
+;    |mem:mem|                                       ; 41 (41)             ; 10 (10)                   ; 131072      ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|mem:mem                                                                                                                                                                          ; mem                 ; work         ;
+;       |altsyncram:u_mem|                           ; 0 (0)               ; 0 (0)                     ; 131072      ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|mem:mem|altsyncram:u_mem                                                                                                                                                         ; altsyncram          ; work         ;
+;          |altsyncram_3mt:auto_generated|           ; 0 (0)               ; 0 (0)                     ; 131072      ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|mem:mem|altsyncram:u_mem|altsyncram_3mt:auto_generated                                                                                                                           ; altsyncram_3mt      ; work         ;
+;    |riscvsingle:rvsingle|                          ; 6933 (0)            ; 2080 (0)                  ; 0           ; 0          ; 7            ; 1       ; 3         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle                                                                                                                                                             ; riscvsingle         ; work         ;
+;       |controller:c|                               ; 53 (23)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|controller:c                                                                                                                                                ; controller          ; work         ;
+;          |aludec:ad|                               ; 5 (5)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|controller:c|aludec:ad                                                                                                                                      ; aludec              ; work         ;
+;          |fpudec:fd|                               ; 18 (18)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|controller:c|fpudec:fd                                                                                                                                      ; fpudec              ; work         ;
+;          |maindec:md|                              ; 7 (7)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|controller:c|maindec:md                                                                                                                                     ; maindec             ; work         ;
+;       |datapath:dp|                                ; 6880 (119)          ; 2080 (0)                  ; 0           ; 0          ; 7            ; 1       ; 3         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|datapath:dp                                                                                                                                                 ; datapath            ; work         ;
 ;          |adder:pcadd4|                            ; 30 (30)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|datapath:dp|adder:pcadd4                                                                                                                                    ; adder               ; work         ;
 ;          |adder:pcaddbranch|                       ; 32 (32)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|datapath:dp|adder:pcaddbranch                                                                                                                               ; adder               ; work         ;
 ;          |alu:alu|                                 ; 329 (329)           ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|datapath:dp|alu:alu                                                                                                                                         ; alu                 ; work         ;
 ;          |extend:ext|                              ; 18 (18)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|datapath:dp|extend:ext                                                                                                                                      ; extend              ; work         ;
-;          |flopr:pcreg|                             ; 20 (20)             ; 32 (32)                   ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|datapath:dp|flopr:pcreg                                                                                                                                     ; flopr               ; work         ;
-;          |fpu_alu:fpu|                             ; 3411 (306)          ; 0 (0)                     ; 0           ; 0          ; 7            ; 1       ; 3         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu                                                                                                                                     ; fpu_alu             ; work         ;
+;          |flopr:pcreg|                             ; 18 (18)             ; 32 (32)                   ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|datapath:dp|flopr:pcreg                                                                                                                                     ; flopr               ; work         ;
+;          |fpu_alu:fpu|                             ; 3409 (304)          ; 0 (0)                     ; 0           ; 0          ; 7            ; 1       ; 3         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu                                                                                                                                     ; fpu_alu             ; work         ;
 ;             |fpu_add_sub:u_add_sub|                ; 616 (616)           ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_add_sub:u_add_sub                                                                                                               ; fpu_add_sub         ; work         ;
-;             |fpu_div:u_div|                        ; 1853 (62)           ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_div:u_div                                                                                                                       ; fpu_div             ; work         ;
+;             |fpu_div:u_div|                        ; 1854 (63)           ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_div:u_div                                                                                                                       ; fpu_div             ; work         ;
 ;                |lpm_divide:Div0|                   ; 1791 (0)            ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_div:u_div|lpm_divide:Div0                                                                                                       ; lpm_divide          ; work         ;
 ;                   |lpm_divide_evl:auto_generated|  ; 1791 (0)            ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_div:u_div|lpm_divide:Div0|lpm_divide_evl:auto_generated                                                                         ; lpm_divide_evl      ; work         ;
 ;                      |sign_div_unsign_gnh:divider| ; 1791 (0)            ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_div:u_div|lpm_divide:Div0|lpm_divide_evl:auto_generated|sign_div_unsign_gnh:divider                                             ; sign_div_unsign_gnh ; work         ;
 ;                         |alt_u_div_ale:divider|    ; 1791 (1790)         ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_div:u_div|lpm_divide:Div0|lpm_divide_evl:auto_generated|sign_div_unsign_gnh:divider|alt_u_div_ale:divider                       ; alt_u_div_ale       ; work         ;
 ;                            |add_sub_u3c:add_sub_1| ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_div:u_div|lpm_divide:Div0|lpm_divide_evl:auto_generated|sign_div_unsign_gnh:divider|alt_u_div_ale:divider|add_sub_u3c:add_sub_1 ; add_sub_u3c         ; work         ;
-;             |fpu_f2i:u_f2i|                        ; 318 (318)           ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_f2i:u_f2i                                                                                                                       ; fpu_f2i             ; work         ;
-;             |fpu_i2f:u_i2f|                        ; 205 (205)           ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_i2f:u_i2f                                                                                                                       ; fpu_i2f             ; work         ;
-;             |fpu_mul:u_mul|                        ; 91 (36)             ; 0 (0)                     ; 0           ; 0          ; 7            ; 1       ; 3         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_mul:u_mul                                                                                                                       ; fpu_mul             ; work         ;
+;             |fpu_f2i:u_f2i|                        ; 317 (317)           ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_f2i:u_f2i                                                                                                                       ; fpu_f2i             ; work         ;
+;             |fpu_i2f:u_i2f|                        ; 206 (206)           ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_i2f:u_i2f                                                                                                                       ; fpu_i2f             ; work         ;
+;             |fpu_mul:u_mul|                        ; 90 (35)             ; 0 (0)                     ; 0           ; 0          ; 7            ; 1       ; 3         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_mul:u_mul                                                                                                                       ; fpu_mul             ; work         ;
 ;                |lpm_mult:Mult0|                    ; 55 (0)              ; 0 (0)                     ; 0           ; 0          ; 7            ; 1       ; 3         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_mul:u_mul|lpm_mult:Mult0                                                                                                        ; lpm_mult            ; work         ;
 ;                   |mult_1os:auto_generated|        ; 55 (55)             ; 0 (0)                     ; 0           ; 0          ; 7            ; 1       ; 3         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_mul:u_mul|lpm_mult:Mult0|mult_1os:auto_generated                                                                                ; mult_1os            ; work         ;
 ;             |fpu_unpack:u_unpack_a|                ; 13 (13)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_unpack:u_unpack_a                                                                                                               ; fpu_unpack          ; work         ;
 ;             |fpu_unpack:u_unpack_b|                ; 9 (9)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_unpack:u_unpack_b                                                                                                               ; fpu_unpack          ; work         ;
-;          |fregfile:frf|                            ; 1365 (1365)         ; 1024 (1024)               ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|datapath:dp|fregfile:frf                                                                                                                                    ; fregfile            ; work         ;
-;          |mux2:fpusrcamux|                         ; 34 (34)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|datapath:dp|mux2:fpusrcamux                                                                                                                                 ; mux2                ; work         ;
+;          |fregfile:frf|                            ; 1372 (1372)         ; 1024 (1024)               ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|datapath:dp|fregfile:frf                                                                                                                                    ; fregfile            ; work         ;
+;          |mux2:fpusrcamux|                         ; 32 (32)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|datapath:dp|mux2:fpusrcamux                                                                                                                                 ; mux2                ; work         ;
 ;          |mux2:fresultmux|                         ; 32 (32)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|datapath:dp|mux2:fresultmux                                                                                                                                 ; mux2                ; work         ;
 ;          |mux2:srcbmux|                            ; 32 (32)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|datapath:dp|mux2:srcbmux                                                                                                                                    ; mux2                ; work         ;
-;          |mux3:pcmux|                              ; 23 (23)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|datapath:dp|mux3:pcmux                                                                                                                                      ; mux3                ; work         ;
+;          |mux3:pcmux|                              ; 27 (27)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|datapath:dp|mux3:pcmux                                                                                                                                      ; mux3                ; work         ;
 ;          |regfile:rf|                              ; 1430 (1430)         ; 1024 (1024)               ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |top|riscvsingle:rvsingle|datapath:dp|regfile:rf                                                                                                                                      ; regfile             ; work         ;
 +----------------------------------------------------+---------------------+---------------------------+-------------+------------+--------------+---------+-----------+------+--------------+------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------+--------------+
 Note: For table entries with two numbers listed, the numbers in parentheses indicate the number of resources of the given type used by the specific entity alone. The numbers listed outside of parentheses indicate the total resources of the given type used by the specific entity and all of its sub-entities in the hierarchy.
 
 
-+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-; Analysis & Synthesis RAM Summary                                                                                                                                        ;
-+-------------------------------------------------------------------+------+----------------+--------------+--------------+--------------+--------------+-------+---------+
-; Name                                                              ; Type ; Mode           ; Port A Depth ; Port A Width ; Port B Depth ; Port B Width ; Size  ; MIF     ;
-+-------------------------------------------------------------------+------+----------------+--------------+--------------+--------------+--------------+-------+---------+
-; mem:mem|altsyncram:u_mem|altsyncram_vlt:auto_generated|ALTSYNCRAM ; AUTO ; True Dual Port ; 1024         ; 32           ; 1024         ; 32           ; 32768 ; mem.mif ;
-+-------------------------------------------------------------------+------+----------------+--------------+--------------+--------------+--------------+-------+---------+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis RAM Summary                                                                                                                                         ;
++-------------------------------------------------------------------+------+----------------+--------------+--------------+--------------+--------------+--------+---------+
+; Name                                                              ; Type ; Mode           ; Port A Depth ; Port A Width ; Port B Depth ; Port B Width ; Size   ; MIF     ;
++-------------------------------------------------------------------+------+----------------+--------------+--------------+--------------+--------------+--------+---------+
+; mem:mem|altsyncram:u_mem|altsyncram_3mt:auto_generated|ALTSYNCRAM ; AUTO ; True Dual Port ; 4096         ; 32           ; 4096         ; 32           ; 131072 ; mem.mif ;
++-------------------------------------------------------------------+------+----------------+--------------+--------------+--------------+--------------+--------+---------+
 
 
 +-----------------------------------------------------+
@@ -358,17 +369,68 @@ Note: For table entries with two numbers listed, the numbers in parentheses indi
 Note: number of Embedded Multiplier Blocks used is only available after a successful fit.
 
 
+Encoding Type:  One-Hot
++-----------------------------------------------------------------------------------------------------------------------------------------+
+; State Machine - |top|lcd_ctrl:u_lcd|next_after_send                                                                                     ;
++---------------------------+---------------------------+---------------------------+---------------------------+-------------------------+
+; Name                      ; next_after_send.ST_INIT_2 ; next_after_send.ST_INIT_4 ; next_after_send.ST_INIT_3 ; next_after_send.ST_IDLE ;
++---------------------------+---------------------------+---------------------------+---------------------------+-------------------------+
+; next_after_send.ST_IDLE   ; 0                         ; 0                         ; 0                         ; 0                       ;
+; next_after_send.ST_INIT_3 ; 0                         ; 0                         ; 1                         ; 1                       ;
+; next_after_send.ST_INIT_4 ; 0                         ; 1                         ; 0                         ; 1                       ;
+; next_after_send.ST_INIT_2 ; 1                         ; 0                         ; 0                         ; 1                       ;
++---------------------------+---------------------------+---------------------------+---------------------------+-------------------------+
+
+
+Encoding Type:  One-Hot
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; State Machine - |top|lcd_ctrl:u_lcd|state                                                                                                                                                                  ;
++--------------------+--------------------+-----------------+-----------------+------------------+---------------+-----------------+-----------------+-----------------+-----------------+-------------------+
+; Name               ; state.ST_WAIT_DONE ; state.ST_E_HOLD ; state.ST_E_HIGH ; state.ST_E_SETUP ; state.ST_IDLE ; state.ST_INIT_4 ; state.ST_INIT_3 ; state.ST_INIT_2 ; state.ST_INIT_1 ; state.ST_PWR_WAIT ;
++--------------------+--------------------+-----------------+-----------------+------------------+---------------+-----------------+-----------------+-----------------+-----------------+-------------------+
+; state.ST_PWR_WAIT  ; 0                  ; 0               ; 0               ; 0                ; 0             ; 0               ; 0               ; 0               ; 0               ; 0                 ;
+; state.ST_INIT_1    ; 0                  ; 0               ; 0               ; 0                ; 0             ; 0               ; 0               ; 0               ; 1               ; 1                 ;
+; state.ST_INIT_2    ; 0                  ; 0               ; 0               ; 0                ; 0             ; 0               ; 0               ; 1               ; 0               ; 1                 ;
+; state.ST_INIT_3    ; 0                  ; 0               ; 0               ; 0                ; 0             ; 0               ; 1               ; 0               ; 0               ; 1                 ;
+; state.ST_INIT_4    ; 0                  ; 0               ; 0               ; 0                ; 0             ; 1               ; 0               ; 0               ; 0               ; 1                 ;
+; state.ST_IDLE      ; 0                  ; 0               ; 0               ; 0                ; 1             ; 0               ; 0               ; 0               ; 0               ; 1                 ;
+; state.ST_E_SETUP   ; 0                  ; 0               ; 0               ; 1                ; 0             ; 0               ; 0               ; 0               ; 0               ; 1                 ;
+; state.ST_E_HIGH    ; 0                  ; 0               ; 1               ; 0                ; 0             ; 0               ; 0               ; 0               ; 0               ; 1                 ;
+; state.ST_E_HOLD    ; 0                  ; 1               ; 0               ; 0                ; 0             ; 0               ; 0               ; 0               ; 0               ; 1                 ;
+; state.ST_WAIT_DONE ; 1                  ; 0               ; 0               ; 0                ; 0             ; 0               ; 0               ; 0               ; 0               ; 1                 ;
++--------------------+--------------------+-----------------+-----------------+------------------+---------------+-----------------+-----------------+-----------------+-----------------+-------------------+
+
+
++---------------------------------------------------------------------------------------+
+; Registers Removed During Synthesis                                                    ;
++----------------------------------------+----------------------------------------------+
+; Register name                          ; Reason for Removal                           ;
++----------------------------------------+----------------------------------------------+
+; keypad_ctrl:u_keypad|key_code[7]       ; Merged with keypad_ctrl:u_keypad|key_code[6] ;
+; keypad_ctrl:u_keypad|key_code[6]       ; Stuck at GND due to stuck port data_in       ;
+; lcd_ctrl:u_lcd|next_after_send~6       ; Lost fanout                                  ;
+; lcd_ctrl:u_lcd|next_after_send~7       ; Lost fanout                                  ;
+; lcd_ctrl:u_lcd|next_after_send~8       ; Lost fanout                                  ;
+; lcd_ctrl:u_lcd|next_after_send~9       ; Lost fanout                                  ;
+; lcd_ctrl:u_lcd|state~11                ; Lost fanout                                  ;
+; lcd_ctrl:u_lcd|state~12                ; Lost fanout                                  ;
+; lcd_ctrl:u_lcd|state~13                ; Lost fanout                                  ;
+; lcd_ctrl:u_lcd|state~14                ; Lost fanout                                  ;
+; Total Number of Removed Registers = 10 ;                                              ;
++----------------------------------------+----------------------------------------------+
+
+
 +------------------------------------------------------+
 ; General Register Statistics                          ;
 +----------------------------------------------+-------+
 ; Statistic                                    ; Value ;
 +----------------------------------------------+-------+
-; Total registers                              ; 2094  ;
-; Number of registers using Synchronous Clear  ; 0     ;
-; Number of registers using Synchronous Load   ; 20    ;
-; Number of registers using Asynchronous Clear ; 0     ;
+; Total registers                              ; 2185  ;
+; Number of registers using Synchronous Clear  ; 80    ;
+; Number of registers using Synchronous Load   ; 18    ;
+; Number of registers using Asynchronous Clear ; 33    ;
 ; Number of registers using Asynchronous Load  ; 0     ;
-; Number of registers using Clock Enable       ; 2060  ;
+; Number of registers using Clock Enable       ; 2104  ;
 ; Number of registers using Preset             ; 0     ;
 +----------------------------------------------+-------+
 
@@ -378,49 +440,59 @@ Note: number of Embedded Multiplier Blocks used is only available after a succes
 +--------------------+-----------+---------------+----------------------+------------------------+------------+-----------------------------------------------------------------------------------------+
 ; Multiplexer Inputs ; Bus Width ; Baseline Area ; Area if Restructured ; Saving if Restructured ; Registered ; Example Multiplexer Output                                                              ;
 +--------------------+-----------+---------------+----------------------+------------------------+------------+-----------------------------------------------------------------------------------------+
+; 3:1                ; 10 bits   ; 20 LEs        ; 10 LEs               ; 10 LEs                 ; Yes        ; |top|mem:mem|leds[0]                                                                    ;
+; 3:1                ; 2 bits    ; 4 LEs         ; 2 LEs                ; 2 LEs                  ; Yes        ; |top|keypad_ctrl:u_keypad|col_idx[1]                                                    ;
 ; 3:1                ; 3 bits    ; 6 LEs         ; 3 LEs                ; 3 LEs                  ; Yes        ; |top|clk_divider:div_1hz|count[2]                                                       ;
+; 3:1                ; 5 bits    ; 10 LEs        ; 5 LEs                ; 5 LEs                  ; Yes        ; |top|keypad_ctrl:u_keypad|key_code[2]                                                   ;
 ; 3:1                ; 2 bits    ; 4 LEs         ; 2 LEs                ; 2 LEs                  ; Yes        ; |top|riscvsingle:rvsingle|datapath:dp|flopr:pcreg|q[0]                                  ;
-; 3:1                ; 20 bits   ; 40 LEs        ; 40 LEs               ; 0 LEs                  ; Yes        ; |top|riscvsingle:rvsingle|datapath:dp|flopr:pcreg|q[18]                                 ;
-; 4:1                ; 11 bits   ; 22 LEs        ; 11 LEs               ; 11 LEs                 ; No         ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_add_sub:u_add_sub|m_small_ext[23] ;
-; 3:1                ; 10 bits   ; 20 LEs        ; 20 LEs               ; 0 LEs                  ; No         ; |top|riscvsingle:rvsingle|datapath:dp|mux3:pcmux|y[10]                                  ;
-; 9:1                ; 22 bits   ; 132 LEs       ; 66 LEs               ; 66 LEs                 ; No         ; |top|riscvsingle:rvsingle|datapath:dp|Mux12                                             ;
-; 9:1                ; 10 bits   ; 60 LEs        ; 40 LEs               ; 20 LEs                 ; No         ; |top|riscvsingle:rvsingle|datapath:dp|Mux25                                             ;
-; 5:1                ; 5 bits    ; 15 LEs        ; 10 LEs               ; 5 LEs                  ; No         ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_add_sub:u_add_sub|m_small_ext[13] ;
+; 3:1                ; 18 bits   ; 36 LEs        ; 36 LEs               ; 0 LEs                  ; Yes        ; |top|riscvsingle:rvsingle|datapath:dp|flopr:pcreg|q[23]                                 ;
+; 4:1                ; 20 bits   ; 40 LEs        ; 20 LEs               ; 20 LEs                 ; Yes        ; |top|keypad_ctrl:u_keypad|db_cnt[19]                                                    ;
+; 5:1                ; 16 bits   ; 48 LEs        ; 16 LEs               ; 32 LEs                 ; Yes        ; |top|keypad_ctrl:u_keypad|scan_cnt[10]                                                  ;
+; 6:1                ; 2 bits    ; 8 LEs         ; 4 LEs                ; 4 LEs                  ; Yes        ; |top|lcd_ctrl:u_lcd|db_reg[5]                                                           ;
+; 9:1                ; 20 bits   ; 120 LEs       ; 20 LEs               ; 100 LEs                ; Yes        ; |top|lcd_ctrl:u_lcd|timer[14]                                                           ;
+; 3:1                ; 12 bits   ; 24 LEs        ; 24 LEs               ; 0 LEs                  ; No         ; |top|riscvsingle:rvsingle|datapath:dp|mux3:pcmux|y[13]                                  ;
+; 4:1                ; 11 bits   ; 22 LEs        ; 11 LEs               ; 11 LEs                 ; No         ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_add_sub:u_add_sub|m_small_ext[18] ;
+; 5:1                ; 5 bits    ; 15 LEs        ; 10 LEs               ; 5 LEs                  ; No         ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_add_sub:u_add_sub|m_small_ext[15] ;
 ; 5:1                ; 3 bits    ; 9 LEs         ; 6 LEs                ; 3 LEs                  ; No         ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_add_sub:u_add_sub|m_small_ext[8]  ;
 ; 6:1                ; 4 bits    ; 16 LEs        ; 12 LEs               ; 4 LEs                  ; No         ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_add_sub:u_add_sub|m_small_ext[7]  ;
-; 6:1                ; 4 bits    ; 16 LEs        ; 12 LEs               ; 4 LEs                  ; No         ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_f2i:u_f2i|mag_int[30]             ;
+; 6:1                ; 4 bits    ; 16 LEs        ; 12 LEs               ; 4 LEs                  ; No         ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_f2i:u_f2i|mag_int[28]             ;
 ; 6:1                ; 3 bits    ; 12 LEs        ; 9 LEs                ; 3 LEs                  ; No         ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_f2i:u_f2i|mag_int[24]             ;
-; 11:1               ; 8 bits    ; 56 LEs        ; 40 LEs               ; 16 LEs                 ; No         ; |top|riscvsingle:rvsingle|datapath:dp|alu:alu|Mux17                                     ;
-; 11:1               ; 8 bits    ; 56 LEs        ; 40 LEs               ; 16 LEs                 ; No         ; |top|riscvsingle:rvsingle|datapath:dp|alu:alu|Mux9                                      ;
-; 7:1                ; 2 bits    ; 8 LEs         ; 6 LEs                ; 2 LEs                  ; No         ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_add_sub:u_add_sub|m_small_ext[0]  ;
-; 7:1                ; 2 bits    ; 8 LEs         ; 8 LEs                ; 0 LEs                  ; No         ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_add_sub:u_add_sub|m_small_ext[3]  ;
-; 7:1                ; 8 bits    ; 32 LEs        ; 24 LEs               ; 8 LEs                  ; No         ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_f2i:u_f2i|mag_int[18]             ;
-; 7:1                ; 8 bits    ; 32 LEs        ; 24 LEs               ; 8 LEs                  ; No         ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_f2i:u_f2i|mag_int[15]             ;
-; 12:1               ; 4 bits    ; 32 LEs        ; 24 LEs               ; 8 LEs                  ; No         ; |top|riscvsingle:rvsingle|datapath:dp|alu:alu|Mux24                                     ;
-; 12:1               ; 4 bits    ; 32 LEs        ; 24 LEs               ; 8 LEs                  ; No         ; |top|riscvsingle:rvsingle|datapath:dp|alu:alu|Mux4                                      ;
+; 11:1               ; 8 bits    ; 56 LEs        ; 40 LEs               ; 16 LEs                 ; No         ; |top|riscvsingle:rvsingle|datapath:dp|alu:alu|Mux19                                     ;
+; 11:1               ; 8 bits    ; 56 LEs        ; 40 LEs               ; 16 LEs                 ; No         ; |top|riscvsingle:rvsingle|datapath:dp|alu:alu|Mux15                                     ;
+; 11:1               ; 22 bits   ; 154 LEs       ; 66 LEs               ; 88 LEs                 ; No         ; |top|riscvsingle:rvsingle|datapath:dp|Mux5                                              ;
+; 11:1               ; 3 bits    ; 21 LEs        ; 12 LEs               ; 9 LEs                  ; No         ; |top|riscvsingle:rvsingle|datapath:dp|Mux25                                             ;
+; 11:1               ; 6 bits    ; 42 LEs        ; 24 LEs               ; 18 LEs                 ; No         ; |top|riscvsingle:rvsingle|datapath:dp|Mux23                                             ;
+; 7:1                ; 2 bits    ; 8 LEs         ; 6 LEs                ; 2 LEs                  ; No         ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_add_sub:u_add_sub|m_small_ext[1]  ;
+; 7:1                ; 2 bits    ; 8 LEs         ; 8 LEs                ; 0 LEs                  ; No         ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_add_sub:u_add_sub|m_small_ext[2]  ;
+; 7:1                ; 8 bits    ; 32 LEs        ; 24 LEs               ; 8 LEs                  ; No         ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_f2i:u_f2i|mag_int[23]             ;
+; 7:1                ; 8 bits    ; 32 LEs        ; 24 LEs               ; 8 LEs                  ; No         ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_f2i:u_f2i|mag_int[14]             ;
+; 12:1               ; 4 bits    ; 32 LEs        ; 24 LEs               ; 8 LEs                  ; No         ; |top|riscvsingle:rvsingle|datapath:dp|alu:alu|Mux27                                     ;
+; 12:1               ; 4 bits    ; 32 LEs        ; 24 LEs               ; 8 LEs                  ; No         ; |top|riscvsingle:rvsingle|datapath:dp|alu:alu|Mux7                                      ;
 ; 8:1                ; 4 bits    ; 20 LEs        ; 16 LEs               ; 4 LEs                  ; No         ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_f2i:u_f2i|mag_int[5]              ;
 ; 13:1               ; 2 bits    ; 16 LEs        ; 14 LEs               ; 2 LEs                  ; No         ; |top|riscvsingle:rvsingle|datapath:dp|alu:alu|Mux29                                     ;
 ; 13:1               ; 2 bits    ; 16 LEs        ; 14 LEs               ; 2 LEs                  ; No         ; |top|riscvsingle:rvsingle|datapath:dp|alu:alu|Mux2                                      ;
-; 9:1                ; 2 bits    ; 12 LEs        ; 10 LEs               ; 2 LEs                  ; No         ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_f2i:u_f2i|mag_int[3]              ;
+; 9:1                ; 2 bits    ; 12 LEs        ; 10 LEs               ; 2 LEs                  ; No         ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_f2i:u_f2i|mag_int[2]              ;
 ; 9:1                ; 8 bits    ; 48 LEs        ; 48 LEs               ; 0 LEs                  ; No         ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_add_sub:u_add_sub|add_sub_out     ;
-; 14:1               ; 2 bits    ; 18 LEs        ; 14 LEs               ; 4 LEs                  ; No         ; |top|riscvsingle:rvsingle|datapath:dp|alu:alu|Mux0                                      ;
+; 14:1               ; 2 bits    ; 18 LEs        ; 14 LEs               ; 4 LEs                  ; No         ; |top|riscvsingle:rvsingle|datapath:dp|alu:alu|Mux1                                      ;
 ; 10:1               ; 2 bits    ; 12 LEs        ; 10 LEs               ; 2 LEs                  ; No         ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_f2i:u_f2i|mag_int[1]              ;
 ; 11:1               ; 7 bits    ; 49 LEs        ; 21 LEs               ; 28 LEs                 ; No         ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_add_sub:u_add_sub|add_sub_out     ;
+; 10:1               ; 3 bits    ; 18 LEs        ; 12 LEs               ; 6 LEs                  ; No         ; |top|lcd_ctrl:u_lcd|state                                                               ;
+; 10:1               ; 4 bits    ; 24 LEs        ; 8 LEs                ; 16 LEs                 ; No         ; |top|lcd_ctrl:u_lcd|state                                                               ;
 ; 12:1               ; 6 bits    ; 48 LEs        ; 24 LEs               ; 24 LEs                 ; No         ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_add_sub:u_add_sub|add_sub_out     ;
 ; 13:1               ; 3 bits    ; 24 LEs        ; 15 LEs               ; 9 LEs                  ; No         ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_add_sub:u_add_sub|add_sub_out     ;
 ; 13:1               ; 2 bits    ; 16 LEs        ; 10 LEs               ; 6 LEs                  ; No         ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_add_sub:u_add_sub|add_sub_out     ;
 ; 14:1               ; 2 bits    ; 18 LEs        ; 12 LEs               ; 6 LEs                  ; No         ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_add_sub:u_add_sub|add_sub_out     ;
-; 23:1               ; 2 bits    ; 30 LEs        ; 28 LEs               ; 2 LEs                  ; No         ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|Mux2                                  ;
-; 26:1               ; 6 bits    ; 102 LEs       ; 90 LEs               ; 12 LEs                 ; No         ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|Mux7                                  ;
-; 29:1               ; 6 bits    ; 114 LEs       ; 42 LEs               ; 72 LEs                 ; No         ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|Mux26                                 ;
-; 31:1               ; 7 bits    ; 140 LEs       ; 56 LEs               ; 84 LEs                 ; No         ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|Mux21                                 ;
-; 31:1               ; 3 bits    ; 60 LEs        ; 27 LEs               ; 33 LEs                 ; No         ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|Mux13                                 ;
+; 23:1               ; 2 bits    ; 30 LEs        ; 28 LEs               ; 2 LEs                  ; No         ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|Mux3                                  ;
+; 26:1               ; 6 bits    ; 102 LEs       ; 90 LEs               ; 12 LEs                 ; No         ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|Mux6                                  ;
+; 29:1               ; 6 bits    ; 114 LEs       ; 42 LEs               ; 72 LEs                 ; No         ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|Mux25                                 ;
+; 31:1               ; 7 bits    ; 140 LEs       ; 56 LEs               ; 84 LEs                 ; No         ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|Mux17                                 ;
+; 31:1               ; 3 bits    ; 60 LEs        ; 27 LEs               ; 33 LEs                 ; No         ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|Mux14                                 ;
 ; 32:1               ; 2 bits    ; 42 LEs        ; 20 LEs               ; 22 LEs                 ; No         ; |top|riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|Mux12                                 ;
 +--------------------+-----------+---------------+----------------------+------------------------+------------+-----------------------------------------------------------------------------------------+
 
 
 +-------------------------------------------------------------------------------+
-; Source assignments for mem:mem|altsyncram:u_mem|altsyncram_vlt:auto_generated ;
+; Source assignments for mem:mem|altsyncram:u_mem|altsyncram_3mt:auto_generated ;
 +---------------------------------+--------------------+------+-----------------+
 ; Assignment                      ; Value              ; From ; To              ;
 +---------------------------------+--------------------+------+-----------------+
@@ -445,7 +517,7 @@ Note: In order to hide this table in the UI and the text report file, please set
 ; Parameter Name ; Value ; Type                        ;
 +----------------+-------+-----------------------------+
 ; WIDTH          ; 32    ; Signed Integer              ;
-; DEPTH          ; 1024  ; Signed Integer              ;
+; DEPTH          ; 4096  ; Signed Integer              ;
 +----------------+-------+-----------------------------+
 Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
 
@@ -463,7 +535,7 @@ Note: In order to hide this table in the UI and the text report file, please set
 ; WIDTH_BYTEENA                      ; 1                    ; Untyped        ;
 ; OPERATION_MODE                     ; BIDIR_DUAL_PORT      ; Untyped        ;
 ; WIDTH_A                            ; 32                   ; Signed Integer ;
-; WIDTHAD_A                          ; 10                   ; Signed Integer ;
+; WIDTHAD_A                          ; 12                   ; Signed Integer ;
 ; NUMWORDS_A                         ; 1                    ; Untyped        ;
 ; OUTDATA_REG_A                      ; UNREGISTERED         ; Untyped        ;
 ; ADDRESS_ACLR_A                     ; NONE                 ; Untyped        ;
@@ -472,7 +544,7 @@ Note: In order to hide this table in the UI and the text report file, please set
 ; INDATA_ACLR_A                      ; NONE                 ; Untyped        ;
 ; BYTEENA_ACLR_A                     ; NONE                 ; Untyped        ;
 ; WIDTH_B                            ; 32                   ; Signed Integer ;
-; WIDTHAD_B                          ; 10                   ; Signed Integer ;
+; WIDTHAD_B                          ; 12                   ; Signed Integer ;
 ; NUMWORDS_B                         ; 1                    ; Untyped        ;
 ; INDATA_REG_B                       ; CLOCK1               ; Untyped        ;
 ; WRCONTROL_WRADDRESS_REG_B          ; CLOCK1               ; Untyped        ;
@@ -506,7 +578,7 @@ Note: In order to hide this table in the UI and the text report file, please set
 ; ECC_PIPELINE_STAGE_ENABLED         ; FALSE                ; Untyped        ;
 ; WIDTH_ECCSTATUS                    ; 3                    ; Untyped        ;
 ; DEVICE_FAMILY                      ; MAX 10               ; Untyped        ;
-; CBXI_PARAMETER                     ; altsyncram_vlt       ; Untyped        ;
+; CBXI_PARAMETER                     ; altsyncram_3mt       ; Untyped        ;
 +------------------------------------+----------------------+----------------+
 Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
 
@@ -558,6 +630,30 @@ Note: In order to hide this table in the UI and the text report file, please set
 +----------------+-------+----------------------------------------------------------------------+
 ; WIDTH          ; 32    ; Signed Integer                                                       ;
 +----------------+-------+----------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: keypad_ctrl:u_keypad ;
++----------------+-------+------------------------------------------+
+; Parameter Name ; Value ; Type                                     ;
++----------------+-------+------------------------------------------+
+; SCAN_MAX       ; 3125  ; Signed Integer                           ;
+; DEBOUNCE_MAX   ; 62500 ; Signed Integer                           ;
++----------------+-------+------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: lcd_ctrl:u_lcd ;
++----------------+-------+------------------------------------+
+; Parameter Name ; Value ; Type                               ;
++----------------+-------+------------------------------------+
+; INIT_WAIT      ; 50000 ; Signed Integer                     ;
+; CLEAR_WAIT     ; 6250  ; Signed Integer                     ;
+; CMD_WAIT       ; 160   ; Signed Integer                     ;
+; E_CYCLES       ; 3     ; Signed Integer                     ;
++----------------+-------+------------------------------------+
 Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
 
 
@@ -669,14 +765,13 @@ Note: In order to hide this table in the UI and the text report file, please set
 +---------------------------------------+---------------------------------------------------------------------------+
 
 
-+----------------------------------------------------------------------------------------------------------------+
-; Port Connectivity Checks: "flopr:resetReg"                                                                     ;
-+------+--------+----------+-------------------------------------------------------------------------------------+
-; Port ; Type   ; Severity ; Details                                                                             ;
-+------+--------+----------+-------------------------------------------------------------------------------------+
-; d    ; Input  ; Info     ; Stuck at VCC                                                                        ;
-; q    ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
-+------+--------+----------+-------------------------------------------------------------------------------------+
++--------------------------------------------+
+; Port Connectivity Checks: "flopr:resetReg" ;
++------+-------+----------+------------------+
+; Port ; Type  ; Severity ; Details          ;
++------+-------+----------+------------------+
+; d    ; Input ; Info     ; Stuck at VCC     ;
++------+-------+----------+------------------+
 
 
 +------------------------------------------------------------------------------------------------------------------+
@@ -723,27 +818,31 @@ Note: In order to hide this table in the UI and the text report file, please set
 +-----------------------+-----------------------------+
 ; Type                  ; Count                       ;
 +-----------------------+-----------------------------+
-; boundary_port         ; 22                          ;
-; cycloneiii_ff         ; 2094                        ;
+; boundary_port         ; 41                          ;
+; cycloneiii_ff         ; 2185                        ;
+;     CLR               ; 13                          ;
+;     CLR SLD           ; 18                          ;
 ;     ENA               ; 2060                        ;
-;     SLD               ; 20                          ;
-;     plain             ; 14                          ;
-; cycloneiii_lcell_comb ; 6939                        ;
-;     arith             ; 1254                        ;
-;         2 data inputs ; 151                         ;
+;     ENA CLR           ; 2                           ;
+;     ENA SCLR          ; 42                          ;
+;     SCLR              ; 38                          ;
+;     plain             ; 12                          ;
+; cycloneiii_lcell_comb ; 7153                        ;
+;     arith             ; 1307                        ;
+;         2 data inputs ; 204                         ;
 ;         3 data inputs ; 1103                        ;
-;     normal            ; 5685                        ;
-;         0 data inputs ; 54                          ;
-;         1 data inputs ; 7                           ;
-;         2 data inputs ; 196                         ;
-;         3 data inputs ; 1213                        ;
-;         4 data inputs ; 4215                        ;
+;     normal            ; 5846                        ;
+;         0 data inputs ; 55                          ;
+;         1 data inputs ; 13                          ;
+;         2 data inputs ; 151                         ;
+;         3 data inputs ; 1248                        ;
+;         4 data inputs ; 4379                        ;
 ; cycloneiii_mac_mult   ; 4                           ;
 ; cycloneiii_mac_out    ; 4                           ;
 ; cycloneiii_ram_block  ; 32                          ;
 ;                       ;                             ;
 ; Max LUT depth         ; 193.70                      ;
-; Average LUT depth     ; 125.58                      ;
+; Average LUT depth     ; 121.51                      ;
 +-----------------------+-----------------------------+
 
 
@@ -752,7 +851,7 @@ Note: In order to hide this table in the UI and the text report file, please set
 +----------------+--------------+
 ; Partition Name ; Elapsed Time ;
 +----------------+--------------+
-; Top            ; 00:00:14     ;
+; Top            ; 00:00:43     ;
 +----------------+--------------+
 
 
@@ -762,7 +861,7 @@ Note: In order to hide this table in the UI and the text report file, please set
 Info: *******************************************************************
 Info: Running Quartus Prime Analysis & Synthesis
     Info: Version 23.1std.1 Build 993 05/14/2024 SC Lite Edition
-    Info: Processing started: Mon Nov 30 15:57:53 2026
+    Info: Processing started: Wed Dec  2 12:43:38 2026
 Info: Command: quartus_map --read_settings_files=on --write_settings_files=off top -c top
 Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
 Info (20030): Parallel compilation is enabled and will use 10 of the 10 processors detected
@@ -820,47 +919,49 @@ Info (12021): Found 1 design units, including 1 entities, in source file fpudec.
     Info (12023): Found entity 1: fpudec File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpudec.sv Line: 4
 Info (12021): Found 1 design units, including 1 entities, in source file clk_divider.sv
     Info (12023): Found entity 1: clk_divider File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/clk_divider.sv Line: 2
+Info (12021): Found 1 design units, including 1 entities, in source file keypad_ctrl.sv
+    Info (12023): Found entity 1: keypad_ctrl File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/keypad_ctrl.sv Line: 1
+Info (12021): Found 1 design units, including 1 entities, in source file lcd_ctrl.sv
+    Info (12023): Found entity 1: lcd_ctrl File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/lcd_ctrl.sv Line: 1
 Info (12127): Elaborating entity "top" for the top level hierarchy
-Info (12128): Elaborating entity "clk_divider" for hierarchy "clk_divider:div_1hz" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/top.sv Line: 32
-Info (12128): Elaborating entity "mem" for hierarchy "mem:mem" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/top.sv Line: 39
-Info (12128): Elaborating entity "altsyncram" for hierarchy "mem:mem|altsyncram:u_mem" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 35
-Info (12130): Elaborated megafunction instantiation "mem:mem|altsyncram:u_mem" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 35
-Info (12133): Instantiated megafunction "mem:mem|altsyncram:u_mem" with the following parameter: File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 35
+Info (12128): Elaborating entity "clk_divider" for hierarchy "clk_divider:div_1hz" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/top.sv Line: 34
+Info (12128): Elaborating entity "mem" for hierarchy "mem:mem" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/top.sv Line: 55
+Info (12128): Elaborating entity "altsyncram" for hierarchy "mem:mem|altsyncram:u_mem" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 40
+Info (12130): Elaborated megafunction instantiation "mem:mem|altsyncram:u_mem" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 40
+Info (12133): Instantiated megafunction "mem:mem|altsyncram:u_mem" with the following parameter: File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 40
     Info (12134): Parameter "OPERATION_MODE" = "BIDIR_DUAL_PORT"
     Info (12134): Parameter "INIT_FILE" = "mem.mif"
     Info (12134): Parameter "WIDTH_A" = "32"
-    Info (12134): Parameter "WIDTHAD_A" = "10"
+    Info (12134): Parameter "WIDTHAD_A" = "12"
     Info (12134): Parameter "WIDTH_B" = "32"
-    Info (12134): Parameter "WIDTHAD_B" = "10"
-Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_vlt.tdf
-    Info (12023): Found entity 1: altsyncram_vlt File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/db/altsyncram_vlt.tdf Line: 28
-Info (12128): Elaborating entity "altsyncram_vlt" for hierarchy "mem:mem|altsyncram:u_mem|altsyncram_vlt:auto_generated" File: c:/intelfpga_lite/23.1std/quartus/libraries/megafunctions/altsyncram.tdf Line: 792
-Info (12128): Elaborating entity "riscvsingle" for hierarchy "riscvsingle:rvsingle" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/top.sv Line: 44
+    Info (12134): Parameter "WIDTHAD_B" = "12"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_3mt.tdf
+    Info (12023): Found entity 1: altsyncram_3mt File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/db/altsyncram_3mt.tdf Line: 28
+Info (12128): Elaborating entity "altsyncram_3mt" for hierarchy "mem:mem|altsyncram:u_mem|altsyncram_3mt:auto_generated" File: c:/intelfpga_lite/23.1std/quartus/libraries/megafunctions/altsyncram.tdf Line: 792
+Info (12128): Elaborating entity "riscvsingle" for hierarchy "riscvsingle:rvsingle" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/top.sv Line: 67
 Info (12128): Elaborating entity "controller" for hierarchy "riscvsingle:rvsingle|controller:c" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/riscvsingle.sv Line: 25
 Info (12128): Elaborating entity "maindec" for hierarchy "riscvsingle:rvsingle|controller:c|maindec:md" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/controller.sv Line: 38
 Info (12128): Elaborating entity "aludec" for hierarchy "riscvsingle:rvsingle|controller:c|aludec:ad" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/controller.sv Line: 40
 Info (12128): Elaborating entity "fpudec" for hierarchy "riscvsingle:rvsingle|controller:c|fpudec:fd" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/controller.sv Line: 45
 Info (12128): Elaborating entity "datapath" for hierarchy "riscvsingle:rvsingle|datapath:dp" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/riscvsingle.sv Line: 32
-Info (12128): Elaborating entity "flopr" for hierarchy "riscvsingle:rvsingle|datapath:dp|flopr:pcreg" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/datapath.sv Line: 34
-Info (12128): Elaborating entity "adder" for hierarchy "riscvsingle:rvsingle|datapath:dp|adder:pcadd4" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/datapath.sv Line: 35
-Info (12128): Elaborating entity "mux3" for hierarchy "riscvsingle:rvsingle|datapath:dp|mux3:pcmux" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/datapath.sv Line: 37
-Info (12128): Elaborating entity "regfile" for hierarchy "riscvsingle:rvsingle|datapath:dp|regfile:rf" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/datapath.sv Line: 41
-Info (12128): Elaborating entity "extend" for hierarchy "riscvsingle:rvsingle|datapath:dp|extend:ext" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/datapath.sv Line: 43
-Info (12128): Elaborating entity "mux2" for hierarchy "riscvsingle:rvsingle|datapath:dp|mux2:srcbmux" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/datapath.sv Line: 46
-Info (12128): Elaborating entity "alu" for hierarchy "riscvsingle:rvsingle|datapath:dp|alu:alu" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/datapath.sv Line: 47
-Info (12128): Elaborating entity "fregfile" for hierarchy "riscvsingle:rvsingle|datapath:dp|fregfile:frf" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/datapath.sv Line: 54
-Info (12128): Elaborating entity "fpu_alu" for hierarchy "riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/datapath.sv Line: 63
+Info (12128): Elaborating entity "flopr" for hierarchy "riscvsingle:rvsingle|datapath:dp|flopr:pcreg" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/datapath.sv Line: 33
+Info (12128): Elaborating entity "adder" for hierarchy "riscvsingle:rvsingle|datapath:dp|adder:pcadd4" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/datapath.sv Line: 34
+Info (12128): Elaborating entity "mux3" for hierarchy "riscvsingle:rvsingle|datapath:dp|mux3:pcmux" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/datapath.sv Line: 36
+Info (12128): Elaborating entity "regfile" for hierarchy "riscvsingle:rvsingle|datapath:dp|regfile:rf" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/datapath.sv Line: 40
+Info (12128): Elaborating entity "extend" for hierarchy "riscvsingle:rvsingle|datapath:dp|extend:ext" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/datapath.sv Line: 42
+Info (12128): Elaborating entity "mux2" for hierarchy "riscvsingle:rvsingle|datapath:dp|mux2:srcbmux" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/datapath.sv Line: 45
+Info (12128): Elaborating entity "alu" for hierarchy "riscvsingle:rvsingle|datapath:dp|alu:alu" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/datapath.sv Line: 46
+Info (12128): Elaborating entity "fregfile" for hierarchy "riscvsingle:rvsingle|datapath:dp|fregfile:frf" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/datapath.sv Line: 53
+Info (12128): Elaborating entity "fpu_alu" for hierarchy "riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/datapath.sv Line: 62
 Info (12128): Elaborating entity "fpu_unpack" for hierarchy "riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_unpack:u_unpack_a" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_alu.sv Line: 35
 Info (12128): Elaborating entity "fpu_add_sub" for hierarchy "riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_add_sub:u_add_sub" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_alu.sv Line: 79
 Info (12128): Elaborating entity "fpu_mul" for hierarchy "riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_mul:u_mul" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_alu.sv Line: 96
 Info (12128): Elaborating entity "fpu_div" for hierarchy "riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_div:u_div" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_alu.sv Line: 113
 Info (12128): Elaborating entity "fpu_f2i" for hierarchy "riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_f2i:u_f2i" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_alu.sv Line: 124
 Info (12128): Elaborating entity "fpu_i2f" for hierarchy "riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_i2f:u_i2f" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_alu.sv Line: 131
-Info (12128): Elaborating entity "flopr" for hierarchy "flopr:resetReg" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/top.sv Line: 47
-Warning (12011): Net is missing source, defaulting to GND
-    Warning (12110): Net "syncReset" is missing source, defaulting to GND File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/top.sv Line: 17
-Warning (12011): Net is missing source, defaulting to GND
-    Warning (12110): Net "syncReset" is missing source, defaulting to GND File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/top.sv Line: 17
+Info (12128): Elaborating entity "keypad_ctrl" for hierarchy "keypad_ctrl:u_keypad" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/top.sv Line: 77
+Info (12128): Elaborating entity "lcd_ctrl" for hierarchy "lcd_ctrl:u_lcd" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/top.sv Line: 90
+Info (12128): Elaborating entity "flopr" for hierarchy "flopr:resetReg" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/top.sv Line: 93
 Info (276014): Found 2 instances of uninferred RAM logic
     Info (276007): RAM logic "riscvsingle:rvsingle|datapath:dp|regfile:rf|rf" is uninferred due to asynchronous read logic File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/regfile.sv Line: 10
     Info (276007): RAM logic "riscvsingle:rvsingle|datapath:dp|fregfile:frf|rf" is uninferred due to asynchronous read logic File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fregfile.sv Line: 11
@@ -898,21 +999,24 @@ Info (12021): Found 1 design units, including 1 entities, in source file db/add_
     Info (12023): Found entity 1: add_sub_u3c File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/db/add_sub_u3c.tdf Line: 23
 Info (13014): Ignored 153 buffer(s)
     Info (13019): Ignored 153 SOFT buffer(s)
+Warning (13024): Output pins are stuck at VCC or GND
+    Warning (13410): Pin "lcd_rw" is stuck at GND File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/top.sv Line: 10
 Info (286030): Timing-Driven Synthesis is running
+Info (17049): 8 registers lost all their fanouts during netlist optimizations.
 Info (144001): Generated suppressed messages file D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/output_files/top.map.smsg
 Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
     Info (16011): Adding 0 node(s), including 0 DDIO, 0 PLL, 0 transceiver and 0 LCELL
-Info (21057): Implemented 9068 device resources after synthesis - the final resource count might be different
-    Info (21058): Implemented 12 input pins
-    Info (21059): Implemented 10 output pins
-    Info (21061): Implemented 9007 logic cells
+Info (21057): Implemented 9278 device resources after synthesis - the final resource count might be different
+    Info (21058): Implemented 16 input pins
+    Info (21059): Implemented 25 output pins
+    Info (21061): Implemented 9198 logic cells
     Info (21064): Implemented 32 RAM segments
     Info (21062): Implemented 7 DSP elements
-Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 5 warnings
-    Info: Peak virtual memory: 4943 megabytes
-    Info: Processing ended: Mon Nov 30 15:58:14 2026
-    Info: Elapsed time: 00:00:21
-    Info: Total CPU time (on all processors): 00:00:33
+Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 3 warnings
+    Info: Peak virtual memory: 4939 megabytes
+    Info: Processing ended: Wed Dec  2 12:44:33 2026
+    Info: Elapsed time: 00:00:55
+    Info: Total CPU time (on all processors): 00:01:09
 
 
 +------------------------------------------+

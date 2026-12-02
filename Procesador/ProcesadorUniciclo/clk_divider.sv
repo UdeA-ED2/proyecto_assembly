@@ -1,7 +1,7 @@
 
 module clk_divider #(
     parameter int F_CLK = 50_000_000,                  // Frecuencia de entrada (50 MHz en DE10-Lite)
-    parameter int F_OUT = 3125000                      // Frecuencia deseada en Hz (ej. 10 Hz)
+    parameter int F_OUT = 3125000                      // Frecuencia deseada en Hz (ej. 320ns)
 )(
     input  logic clk,                                  // Reloj principal de la FPGA (Pin P11)
     input  logic reset,                                // Reset síncrono activo en alto (1)
