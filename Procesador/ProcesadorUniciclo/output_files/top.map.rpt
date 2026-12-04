@@ -1,5 +1,5 @@
 Analysis & Synthesis report for top
-Wed Dec  2 12:44:33 2026
+Fri Dec  4 12:54:48 2026
 Quartus Prime Version 23.1std.1 Build 993 05/14/2024 SC Lite Edition
 
 
@@ -71,7 +71,7 @@ https://fpgasoftware.intel.com/eula.
 +-------------------------------------------------------------------------------------+
 ; Analysis & Synthesis Summary                                                        ;
 +------------------------------------+------------------------------------------------+
-; Analysis & Synthesis Status        ; Successful - Wed Dec  2 12:44:32 2026          ;
+; Analysis & Synthesis Status        ; Successful - Fri Dec  4 12:54:48 2026          ;
 ; Quartus Prime Version              ; 23.1std.1 Build 993 05/14/2024 SC Lite Edition ;
 ; Revision Name                      ; top                                            ;
 ; Top-level Entity Name              ; top                                            ;
@@ -189,14 +189,13 @@ https://fpgasoftware.intel.com/eula.
 ;                            ;             ;
 ; Usage by Processor         ; % Time Used ;
 ;     Processor 1            ; 100.0%      ;
-;     Processor 2            ;   0.2%      ;
+;     Processor 2            ;   0.1%      ;
 ;     Processor 3            ;   0.1%      ;
 ;     Processor 4            ;   0.1%      ;
 ;     Processor 5            ;   0.1%      ;
-;     Processor 6            ;   0.1%      ;
-;     Processor 7            ;   0.1%      ;
-;     Processor 8            ;   0.1%      ;
-;     Processors 9-10        ;   0.1%      ;
+;     Processor 6            ;   0.0%      ;
+;     Processor 7            ;   0.0%      ;
+;     Processors 8-10        ;   0.0%      ;
 +----------------------------+-------------+
 
 
@@ -851,7 +850,7 @@ Note: In order to hide this table in the UI and the text report file, please set
 +----------------+--------------+
 ; Partition Name ; Elapsed Time ;
 +----------------+--------------+
-; Top            ; 00:00:43     ;
+; Top            ; 00:00:34     ;
 +----------------+--------------+
 
 
@@ -861,7 +860,7 @@ Note: In order to hide this table in the UI and the text report file, please set
 Info: *******************************************************************
 Info: Running Quartus Prime Analysis & Synthesis
     Info: Version 23.1std.1 Build 993 05/14/2024 SC Lite Edition
-    Info: Processing started: Wed Dec  2 12:43:38 2026
+    Info: Processing started: Fri Dec  4 12:54:02 2026
 Info: Command: quartus_map --read_settings_files=on --write_settings_files=off top -c top
 Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
 Info (20030): Parallel compilation is enabled and will use 10 of the 10 processors detected
@@ -925,7 +924,7 @@ Info (12021): Found 1 design units, including 1 entities, in source file lcd_ctr
     Info (12023): Found entity 1: lcd_ctrl File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/lcd_ctrl.sv Line: 1
 Info (12127): Elaborating entity "top" for the top level hierarchy
 Info (12128): Elaborating entity "clk_divider" for hierarchy "clk_divider:div_1hz" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/top.sv Line: 34
-Info (12128): Elaborating entity "mem" for hierarchy "mem:mem" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/top.sv Line: 55
+Info (12128): Elaborating entity "mem" for hierarchy "mem:mem" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/top.sv Line: 54
 Info (12128): Elaborating entity "altsyncram" for hierarchy "mem:mem|altsyncram:u_mem" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 40
 Info (12130): Elaborated megafunction instantiation "mem:mem|altsyncram:u_mem" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 40
 Info (12133): Instantiated megafunction "mem:mem|altsyncram:u_mem" with the following parameter: File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/mem.sv Line: 40
@@ -938,7 +937,7 @@ Info (12133): Instantiated megafunction "mem:mem|altsyncram:u_mem" with the foll
 Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_3mt.tdf
     Info (12023): Found entity 1: altsyncram_3mt File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/db/altsyncram_3mt.tdf Line: 28
 Info (12128): Elaborating entity "altsyncram_3mt" for hierarchy "mem:mem|altsyncram:u_mem|altsyncram_3mt:auto_generated" File: c:/intelfpga_lite/23.1std/quartus/libraries/megafunctions/altsyncram.tdf Line: 792
-Info (12128): Elaborating entity "riscvsingle" for hierarchy "riscvsingle:rvsingle" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/top.sv Line: 67
+Info (12128): Elaborating entity "riscvsingle" for hierarchy "riscvsingle:rvsingle" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/top.sv Line: 66
 Info (12128): Elaborating entity "controller" for hierarchy "riscvsingle:rvsingle|controller:c" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/riscvsingle.sv Line: 25
 Info (12128): Elaborating entity "maindec" for hierarchy "riscvsingle:rvsingle|controller:c|maindec:md" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/controller.sv Line: 38
 Info (12128): Elaborating entity "aludec" for hierarchy "riscvsingle:rvsingle|controller:c|aludec:ad" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/controller.sv Line: 40
@@ -959,9 +958,9 @@ Info (12128): Elaborating entity "fpu_mul" for hierarchy "riscvsingle:rvsingle|d
 Info (12128): Elaborating entity "fpu_div" for hierarchy "riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_div:u_div" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_alu.sv Line: 113
 Info (12128): Elaborating entity "fpu_f2i" for hierarchy "riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_f2i:u_f2i" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_alu.sv Line: 124
 Info (12128): Elaborating entity "fpu_i2f" for hierarchy "riscvsingle:rvsingle|datapath:dp|fpu_alu:fpu|fpu_i2f:u_i2f" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fpu_alu.sv Line: 131
-Info (12128): Elaborating entity "keypad_ctrl" for hierarchy "keypad_ctrl:u_keypad" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/top.sv Line: 77
-Info (12128): Elaborating entity "lcd_ctrl" for hierarchy "lcd_ctrl:u_lcd" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/top.sv Line: 90
-Info (12128): Elaborating entity "flopr" for hierarchy "flopr:resetReg" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/top.sv Line: 93
+Info (12128): Elaborating entity "keypad_ctrl" for hierarchy "keypad_ctrl:u_keypad" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/top.sv Line: 76
+Info (12128): Elaborating entity "lcd_ctrl" for hierarchy "lcd_ctrl:u_lcd" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/top.sv Line: 89
+Info (12128): Elaborating entity "flopr" for hierarchy "flopr:resetReg" File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/top.sv Line: 92
 Info (276014): Found 2 instances of uninferred RAM logic
     Info (276007): RAM logic "riscvsingle:rvsingle|datapath:dp|regfile:rf|rf" is uninferred due to asynchronous read logic File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/regfile.sv Line: 10
     Info (276007): RAM logic "riscvsingle:rvsingle|datapath:dp|fregfile:frf|rf" is uninferred due to asynchronous read logic File: D:/CosasUdeA/DIGITALES II/LAB/RiscV-SystemVerilog/Procesador/ProcesadorUniciclo/fregfile.sv Line: 11
@@ -1013,10 +1012,10 @@ Info (21057): Implemented 9278 device resources after synthesis - the final reso
     Info (21064): Implemented 32 RAM segments
     Info (21062): Implemented 7 DSP elements
 Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 3 warnings
-    Info: Peak virtual memory: 4939 megabytes
-    Info: Processing ended: Wed Dec  2 12:44:33 2026
-    Info: Elapsed time: 00:00:55
-    Info: Total CPU time (on all processors): 00:01:09
+    Info: Peak virtual memory: 4954 megabytes
+    Info: Processing ended: Fri Dec  4 12:54:49 2026
+    Info: Elapsed time: 00:00:47
+    Info: Total CPU time (on all processors): 00:00:59
 
 
 +------------------------------------------+

@@ -1,0 +1,706 @@
+.global _start                        # Exporta _start como punto de entrada global
+
+_start:                               # Punto de inicio del programa
+    beq   zero, zero, main            # Salta incondicionalmente a main sobre la tabla de datos
+
+# Tabla de datos alineada a 32 bits (direcciones fijas desde 0x0004 hasta 0x02FC)
+msg_prompt:
+    .word 62, 0                       # Offset 4: ">"
+
+msg_igual:
+    .word 61, 0                       # Offset 12: "="
+
+msg_error:
+    .word 83, 73, 78, 84, 65, 88, 73, 83, 0   # Offset 20: "SINTAXIS"
+
+msg_division_cero:
+    .word 68, 73, 86, 32, 67, 69, 82, 79, 0   # Offset 56: "DIV CERO"
+
+msg_error_float:
+    .word 79, 86, 69, 82, 70, 76, 79, 87, 0   # Offset 92: "OVERFLOW"
+
+msg_underflow:
+    .word 85, 78, 68, 82, 70, 76, 79, 87, 0   # Offset 128: "UNDRFLOW"
+
+buffer_entrada:
+    .space 64                         # Offset 164: Buffer de teclado (16 palabras)
+
+bcd_op1:
+    .space 64                         # Offset 228: Estructura BCD operando 1
+
+bcd_op2:
+    .space 64                         # Offset 292: Estructura BCD operando 2
+
+bcd_res:
+    .space 64                         # Offset 356: Estructura BCD resultado
+
+constante_100000:
+    .word 0x47C35000                  # Offset 420: 100000.0 en IEEE-754
+
+menos_un_float:
+    .word 0xBF800000                  # Offset 424: -1.0 en IEEE-754
+
+potencias10_10dig:
+    .word 1000000000, 100000000, 10000000, 1000000, 100000   # Offset 428: 10^9 a 10^5
+    .word 10000, 1000, 100, 10, 1     # Potencias 10^4 a 10^0
+
+potencias10_5dig:
+    .word 10000, 1000, 100, 10, 1     # Offset 468: 10^4 a 10^0 para decimales
+
+mascara_signo:
+    .word 0x80000000                  # Offset 488: Bit 31 (signo IEEE-754)
+
+mascara_exponente:
+    .word 0x7F800000                  # Offset 492: Bits [30:23] (exponente IEEE-754)
+
+mascara_magnitud:
+    .word 0x7FFFFFFF                  # Offset 496: Bits [30:0] (magnitud sin signo)
+
+limite_underflow:
+    .word 0x36A7C5AC                  # Offset 500: 0.000005 en IEEE-754
+
+limite_overflow:
+    .word 0x4F000000                  # Offset 504: 2147483648.0 en IEEE-754
+
+reserva_stack:
+    .space 256                        # Offset 508: Espacio de pila (64 palabras, tope en 764)
+
+main:
+    addi  sp, zero, 764               # Inicializa puntero de pila sp en tope_stack (764)
+
+    addi  s7, zero, -7                # Carga -7 (0xFFFFFFF9) en s7 para formar 0xFF200000
+    add   s7, s7, s7                  # Desplaza s7 1 bit a la izquierda (-7 << 1)
+    add   s7, s7, s7                  # Desplaza s7 1 bit a la izquierda (-7 << 2)
+    add   s7, s7, s7                  # Desplaza s7 1 bit a la izquierda (-7 << 3)
+    add   s7, s7, s7                  # Desplaza s7 1 bit a la izquierda (-7 << 4)
+    add   s7, s7, s7                  # Desplaza s7 1 bit a la izquierda (-7 << 5)
+    add   s7, s7, s7                  # Desplaza s7 1 bit a la izquierda (-7 << 6)
+    add   s7, s7, s7                  # Desplaza s7 1 bit a la izquierda (-7 << 7)
+    add   s7, s7, s7                  # Desplaza s7 1 bit a la izquierda (-7 << 8)
+    add   s7, s7, s7                  # Desplaza s7 1 bit a la izquierda (-7 << 9)
+    add   s7, s7, s7                  # Desplaza s7 1 bit a la izquierda (-7 << 10)
+    add   s7, s7, s7                  # Desplaza s7 1 bit a la izquierda (-7 << 11)
+    add   s7, s7, s7                  # Desplaza s7 1 bit a la izquierda (-7 << 12)
+    add   s7, s7, s7                  # Desplaza s7 1 bit a la izquierda (-7 << 13)
+    add   s7, s7, s7                  # Desplaza s7 1 bit a la izquierda (-7 << 14)
+    add   s7, s7, s7                  # Desplaza s7 1 bit a la izquierda (-7 << 15)
+    add   s7, s7, s7                  # Desplaza s7 1 bit a la izquierda (-7 << 16)
+    add   s7, s7, s7                  # Desplaza s7 1 bit a la izquierda (-7 << 17)
+    add   s7, s7, s7                  # Desplaza s7 1 bit a la izquierda (-7 << 18)
+    add   s7, s7, s7                  # Desplaza s7 1 bit a la izquierda (-7 << 19)
+    add   s7, s7, s7                  # Desplaza s7 1 bit a la izquierda (-7 << 20)
+    add   s7, s7, s7                  # Desplaza s7 1 bit a la izquierda (-7 << 21) -> s7 = 0xFF200000
+
+ciclo_principal:
+    sw    zero, 0(s7)                 # Apaga todos los LEDs al iniciar nueva operacion
+
+    addi  a0, zero, 0x01              # Comando LCD 0x01: limpiar pantalla
+    jal   ra, LCD_EnviarCmd           # Envia comando de limpieza a la LCD
+
+    addi  a0, zero, 4                 # Carga direccion de msg_prompt (">")
+    jal   ra, ImprimirCadenaLCD       # Imprime ">" en la linea 1 de la LCD
+
+    addi  a0, zero, 164               # Carga direccion de buffer_entrada
+    jal   ra, LeerLineaTeclado        # Lee teclas desde teclado hasta presionar '#'
+
+    addi  a0, zero, 164               # Pasa direccion de buffer_entrada para analizar
+    jal   ra, BuscarOperador          # Busca el operador (+, -, *, /) en la cadena
+    addi  s0, a0, 0                   # Guarda codigo ASCII del operador en s0
+    addi  s1, a1, 0                   # Guarda puntero al segundo operando en s1
+    beq   s0, zero, error_operacion   # Si no hay operador valido, salta a error de sintaxis
+
+    addi  a0, zero, 164               # Puntero al operando 1 en buffer_entrada
+    addi  a1, zero, 228               # Puntero destino a estructura bcd_op1
+    jal   ra, ascii_a_bcd             # Convierte operando 1 de ASCII a BCD
+    lw    t0, 0(a1)                   # Lee codigo de estado de bcd_op1
+    addi  t1, zero, 2                 # Carga codigo 2 (Overflow)
+    beq   t0, t1, error_float         # Si estado == 2, salta a error_float
+    addi  t1, zero, 3                 # Carga codigo 3 (Underflow)
+    beq   t0, t1, error_underflow     # Si estado == 3, salta a error_underflow
+    addi  t1, zero, 4                 # Carga codigo 4 (Sintaxis invalida)
+    beq   t0, t1, error_operacion     # Si estado == 4, salta a error_operacion
+
+    addi  a0, zero, 228               # Puntero a bcd_op1
+    jal   ra, bcd_a_float             # Convierte bcd_op1 a IEEE-754 en fa0
+    fmv.x.w t0, fa0                   # Copia bits flotantes de fa0 al entero t0
+    fmv.w.x fs0, t0                   # Guarda operando 1 flotante en fs0
+
+    addi  a0, s1, 0                   # Puntero al operando 2 en buffer_entrada
+    addi  a1, zero, 292               # Puntero destino a estructura bcd_op2
+    jal   ra, ascii_a_bcd             # Convierte operando 2 de ASCII a BCD
+    lw    t0, 0(a1)                   # Lee codigo de estado de bcd_op2
+    addi  t1, zero, 2                 # Carga codigo 2 (Overflow)
+    beq   t0, t1, error_float         # Si estado == 2, salta a error_float
+    addi  t1, zero, 3                 # Carga codigo 3 (Underflow)
+    beq   t0, t1, error_underflow     # Si estado == 3, salta a error_underflow
+    addi  t1, zero, 4                 # Carga codigo 4 (Sintaxis invalida)
+    beq   t0, t1, error_operacion     # Si estado == 4, salta a error_operacion
+
+    addi  a0, zero, 292               # Puntero a bcd_op2
+    jal   ra, bcd_a_float             # Convierte bcd_op2 a IEEE-754 en fa0
+    fmv.x.w t0, fa0                   # Copia bits flotantes de fa0 al entero t0
+    fmv.w.x fs1, t0                   # Guarda operando 2 flotante en fs1
+
+    addi  t0, zero, 43                # Carga ASCII '+' (43)
+    beq   s0, t0, op_suma             # Si operador == '+', salta a op_suma
+    addi  t0, zero, 45                # Carga ASCII '-' (45)
+    beq   s0, t0, op_resta            # Si operador == '-', salta a op_resta
+    addi  t0, zero, 42                # Carga ASCII '*' (42)
+    beq   s0, t0, op_mult             # Si operador == '*', salta a op_mult
+    addi  t0, zero, 47                # Carga ASCII '/' (47)
+    beq   s0, t0, op_div              # Si operador == '/', salta a op_div
+    beq   zero, zero, error_operacion # Si no coincide con ninguno, salta a error_operacion
+
+op_suma:
+    fadd.s fa0, fs0, fs1              # Calcula fa0 = fs0 + fs1
+    beq   zero, zero, procesar_resultado # Salta a procesar el resultado
+
+op_resta:
+    fsub.s fa0, fs0, fs1              # Calcula fa0 = fs0 - fs1
+    beq   zero, zero, procesar_resultado # Salta a procesar el resultado
+
+op_mult:
+    fmul.s fa0, fs0, fs1              # Calcula fa0 = fs0 * fs1
+    beq   zero, zero, procesar_resultado # Salta a procesar el resultado
+
+op_div:
+    fmv.x.w t0, fs1                   # Extrae bits del divisor fs1 al registro entero t0
+    lw    t1, 496(zero)               # Carga mascara_magnitud (0x7FFFFFFF)
+    and   t0, t0, t1                  # Enmascara el bit de signo para evaluar magnitud
+    beq   t0, zero, error_division_cero # Si divisor == 0.0 o -0.0, salta a error_division_cero
+    fdiv.s fa0, fs0, fs1              # Calcula fa0 = fs0 / fs1
+    beq   zero, zero, procesar_resultado # Salta a procesar el resultado
+
+procesar_resultado:
+    addi  a0, zero, 356               # Puntero destino a estructura bcd_res
+    jal   ra, float_a_bcd             # Convierte resultado fa0 a estructura BCD
+    lw    t0, 0(a0)                   # Lee codigo de estado de bcd_res
+    addi  t1, zero, 2                 # Carga codigo 2 (Overflow/NaN/Inf)
+    beq   t0, t1, error_float         # Si estado == 2, salta a error_float
+    addi  t1, zero, 3                 # Carga codigo 3 (Underflow)
+    beq   t0, t1, error_underflow     # Si estado == 3, salta a error_underflow
+
+    addi  a0, zero, 0xC0              # Comando LCD 0xC0: mover cursor a linea 2
+    jal   ra, LCD_EnviarCmd           # Envia comando de posicionamiento a la LCD
+
+    addi  a0, zero, 12                # Carga direccion de msg_igual ("=")
+    jal   ra, ImprimirCadenaLCD       # Imprime "=" en la linea 2 de la LCD
+
+    addi  a0, zero, 356               # Puntero a bcd_res
+    jal   ra, bcd_a_ascii             # Convierte bcd_res a caracteres e imprime en LCD
+
+    addi  t1, zero, 0x001             # Prepara mascara para encender LED[0]
+    sw    t1, 0(s7)                   # Enciende LED[0] indicando operacion exitosa
+
+    jal   ra, LeerTecla               # Espera pulsacion de cualquier tecla para continuar
+    beq   zero, zero, ciclo_principal # Reinicia el ciclo para una nueva operacion
+
+error_division_cero:
+    addi  a0, zero, 56                # Carga direccion de msg_division_cero ("DIV CERO")
+    beq   zero, zero, mostrar_error   # Salta a mostrar el error en pantalla
+
+error_float:
+    addi  a0, zero, 92                # Carga direccion de msg_error_float ("OVERFLOW")
+    beq   zero, zero, mostrar_error   # Salta a mostrar el error en pantalla
+
+error_underflow:
+    addi  a0, zero, 128               # Carga direccion de msg_underflow ("UNDRFLOW")
+    beq   zero, zero, mostrar_error   # Salta a mostrar el error en pantalla
+
+error_operacion:
+    addi  a0, zero, 20                # Carga direccion de msg_error ("SINTAXIS")
+
+mostrar_error:
+    addi  sp, sp, -4                  # Reserva 4 bytes en la pila
+    sw    a0, 0(sp)                   # Guarda el puntero del mensaje de error en la pila
+
+    addi  a0, zero, 0xC0              # Comando LCD 0xC0: mover cursor a linea 2
+    jal   ra, LCD_EnviarCmd           # Posiciona cursor en la segunda fila de la LCD
+
+    addi  a0, zero, 12                # Carga direccion de msg_igual ("=")
+    jal   ra, ImprimirCadenaLCD       # Imprime "=" antes del mensaje de error
+
+    lw    a0, 0(sp)                   # Recupera puntero del mensaje de error desde la pila
+    addi  sp, sp, 4                   # Libera el espacio reservado en la pila
+    jal   ra, ImprimirCadenaLCD       # Imprime el texto de error en la LCD
+
+    addi  t1, zero, 0x3FF             # Prepara mascara 0x3FF (10 bits en 1)
+    sw    t1, 0(s7)                   # Enciende todos los LEDs indicando error
+
+    jal   ra, LeerTecla               # Espera pulsacion de cualquier tecla
+    beq   zero, zero, ciclo_principal # Reinicia el ciclo principal
+
+# Convierte cadena ASCII (a0) en estructura BCD de 16 palabras (a1)
+ascii_a_bcd:
+    addi  t0, a1, 0                   # Copia puntero base de destino BCD en t0
+    addi  t1, zero, 16                # Contador de 16 palabras a limpiar
+limpiar_bcd_loop:
+    sw    zero, 0(t0)                 # Escribe 0 en la palabra actual del BCD
+    addi  t0, t0, 4                   # Avanza a la siguiente palabra (4 bytes)
+    addi  t1, t1, -1                  # Decrementa el contador de palabras
+    bne   t1, zero, limpiar_bcd_loop  # Repite hasta limpiar las 16 palabras
+
+    lw    t0, 0(a0)                   # Lee el primer caracter ASCII de la cadena
+    beq   t0, zero, error_sintaxis_ascii # Si la cadena esta vacia, error de sintaxis
+    addi  t1, zero, 45                # Carga ASCII '-' (45)
+    bne   t0, t1, contar_digitos_init # Si no empieza con '-', pasa a contar digitos
+    addi  t1, zero, 1                 # Carga 1 (indicador de signo negativo)
+    sw    t1, 0(a1)                   # Guarda signo = 1 en palabra 0 del BCD
+    addi  a0, a0, 4                   # Avanza puntero ASCII al siguiente caracter
+    lw    t0, 0(a0)                   # Lee el caracter despues del signo '-'
+    beq   t0, zero, error_sintaxis_ascii # Si solo habia un '-', error de sintaxis
+
+contar_digitos_init:
+    addi  t0, a0, 0                   # Copia puntero de lectura en t0 para explorar
+    addi  t1, zero, 0                 # Inicializa contador de digitos enteros en 0
+contar_enteros_loop:
+    lw    t2, 0(t0)                   # Lee caracter ASCII actual
+    beq   t2, zero, fin_contar        # Si llega al terminador nulo (0), termina conteo
+    addi  t3, zero, 46                # Carga ASCII '.' (46)
+    beq   t2, t3, fin_contar          # Si encuentra punto decimal, termina conteo entero
+    addi  t3, zero, 48                # Carga ASCII '0' (48)
+    blt   t2, t3, error_sintaxis_ascii # Si caracter < '0', error de sintaxis
+    addi  t3, zero, 58                # Carga ASCII '9' + 1 (58)
+    bge   t2, t3, error_sintaxis_ascii # Si caracter > '9', error de sintaxis
+    addi  t1, t1, 1                   # Incrementa contador de digitos enteros
+    addi  t0, t0, 4                   # Avanza al siguiente caracter ASCII
+    beq   zero, zero, contar_enteros_loop # Continua contando digitos enteros
+
+fin_contar:
+    addi  t2, zero, 10                # Carga maximo permitido de 10 digitos enteros
+    blt   t2, t1, error_ovf_ascii     # Si hay mas de 10 digitos enteros, salta a overflow
+    sub   t2, t2, t1                  # Calcula ceros a la izquierda (10 - num_enteros)
+    add   t2, t2, t2                  # Multiplica desplazamiento por 2
+    add   t2, t2, t2                  # Multiplica desplazamiento por 4 (offset en bytes)
+    addi  t2, t2, 4                   # Suma 4 bytes para saltar la palabra 0 (signo)
+    add   t0, a1, t2                  # Calcula direccion inicial de escritura en BCD
+
+escribir_enteros:
+    beq   t1, zero, chequear_decimal  # Si ya escribio todos los enteros, revisa decimales
+    lw    t2, 0(a0)                   # Lee caracter ASCII del digito entero
+    addi  t2, t2, -48                 # Convierte de ASCII ('0'-'9') a valor numerico (0-9)
+    sw    t2, 0(t0)                   # Guarda el digito en la estructura BCD
+    addi  t0, t0, 4                   # Avanza puntero de escritura en BCD
+    addi  a0, a0, 4                   # Avanza puntero de lectura en cadena ASCII
+    addi  t1, t1, -1                  # Decrementa digitos enteros restantes
+    beq   zero, zero, escribir_enteros # Repite hasta guardar todos los enteros
+
+chequear_decimal:
+    lw    t2, 0(a0)                   # Lee siguiente caracter tras los digitos enteros
+    beq   t2, zero, fin_ascii_bcd     # Si es fin de cadena (0), conversion exitosa
+    addi  t3, zero, 46                # Carga ASCII '.' (46)
+    bne   t2, t3, error_sintaxis_ascii # Si no es punto decimal, error de sintaxis
+    addi  a0, a0, 4                   # Avanza puntero ASCII despues del punto '.'
+    addi  t0, a1, 44                  # Apunta a palabra 11 (offset 44: primer decimal BCD)
+    addi  t1, zero, 5                 # Inicializa contador para maximo 5 cifras decimales
+
+escribir_decimales:
+    beq   t1, zero, chequear_resto_underflow # Si ya leyo 5 decimales, verifica digitos extra
+    lw    t2, 0(a0)                   # Lee caracter ASCII decimal
+    beq   t2, zero, fin_ascii_bcd     # Si termina la cadena, finaliza conversion
+    addi  t3, zero, 48                # Carga ASCII '0' (48)
+    blt   t2, t3, error_sintaxis_ascii # Si caracter < '0', error de sintaxis
+    addi  t3, zero, 58                # Carga ASCII '9' + 1 (58)
+    bge   t2, t3, error_sintaxis_ascii # Si caracter > '9', error de sintaxis
+    addi  t2, t2, -48                 # Convierte caracter ASCII a digito (0-9)
+    sw    t2, 0(t0)                   # Guarda el digito decimal en el BCD
+    addi  t0, t0, 4                   # Avanza puntero de escritura en BCD
+    addi  a0, a0, 4                   # Avanza puntero de lectura en cadena ASCII
+    addi  t1, t1, -1                  # Decrementa contador de decimales restantes
+    beq   zero, zero, escribir_decimales # Repite para los siguientes decimales
+
+chequear_resto_underflow:
+    lw    t2, 0(a0)                   # Lee digitos decimales mas alla de la 5ta posicion
+    beq   t2, zero, fin_ascii_bcd     # Si termina la cadena, finaliza sin error
+    addi  t3, zero, 48                # Carga ASCII '0' (48)
+    blt   t2, t3, error_sintaxis_ascii # Si caracter < '0', error de sintaxis
+    addi  t3, zero, 58                # Carga ASCII '9' + 1 (58)
+    bge   t2, t3, error_sintaxis_ascii # Si caracter > '9', error de sintaxis
+    addi  t3, zero, 49                # Carga ASCII '1' (49)
+    blt   t2, t3, sig_caracter_und    # Si el digito es '0', sigue revisando
+
+    addi  t3, a1, 4                   # Apunta a palabra 1 del BCD para revisar si es 0.00000
+    addi  t4, zero, 15                # Contador de los 15 digitos (10 enteros + 5 decimales)
+chk_cero_loop:
+    lw    t5, 0(t3)                   # Lee digito almacenado en el BCD
+    bne   t5, zero, fin_ascii_bcd     # Si algun digito guardado != 0, no hay underflow
+    addi  t3, t3, 4                   # Avanza al siguiente digito del BCD
+    addi  t4, t4, -1                  # Decrementa contador de digitos revisados
+    bne   t4, zero, chk_cero_loop     # Continua revisando los 15 digitos
+
+    addi  t4, zero, 3                 # Carga codigo 3 (Underflow: numero != 0 pero < 0.00001)
+    sw    t4, 0(a1)                   # Guarda estado 3 en palabra 0 del BCD
+    jalr  zero, 0(ra)                 # Retorna al llamador
+
+sig_caracter_und:
+    addi  a0, a0, 4                   # Avanza al siguiente caracter ASCII extra
+    beq   zero, zero, chequear_resto_underflow # Continua verificando restos decimales
+
+error_ovf_ascii:
+    addi  t4, zero, 2                 # Carga codigo 2 (Overflow)
+    sw    t4, 0(a1)                   # Guarda estado 2 en palabra 0 del BCD
+    jalr  zero, 0(ra)                 # Retorna al llamador
+
+error_sintaxis_ascii:
+    addi  t4, zero, 4                 # Carga codigo 4 (Error de sintaxis)
+    sw    t4, 0(a1)                   # Guarda estado 4 en palabra 0 del BCD
+
+fin_ascii_bcd:
+    jalr  zero, 0(ra)                 # Retorna de ascii_a_bcd
+
+# Convierte estructura BCD (a0) a flotante IEEE-754 en fa0
+bcd_a_float:
+    lw    t0, 0(a0)                   # Lee signo del numero BCD (0 = positivo, 1 = negativo)
+    addi  a0, a0, 4                   # Avanza puntero a la palabra 1 (primer digito entero)
+    fcvt.s.w fa0, zero                # Inicializa acumulador flotante fa0 = 0.0
+    addi  t1, zero, 428               # Carga direccion base de potencias10_10dig
+    addi  t3, zero, 10                # Contador de 10 digitos enteros
+
+bucle_entero:
+    beq   t3, zero, fin_entero        # Si proceso los 10 digitos enteros, pasa a decimales
+    lw    t4, 0(a0)                   # Lee digito entero actual del BCD
+    beq   t4, zero, sig_digito_entero # Si el digito es 0, omite multiplicacion
+    fcvt.s.w ft0, t4                  # Convierte digito entero t4 a float en ft0
+    lw    t5, 0(t1)                   # Lee potencia de 10 correspondiente desde memoria
+    fcvt.s.w ft1, t5                  # Convierte potencia de 10 a float en ft1
+    fmul.s ft0, ft0, ft1              # Calcula ft0 = digito * potencia_10
+    fadd.s fa0, fa0, ft0              # Acumula en fa0 = fa0 + ft0
+sig_digito_entero:
+    addi  a0, a0, 4                   # Avanza puntero de estructura BCD
+    addi  t1, t1, 4                   # Avanza puntero de tabla de potencias
+    addi  t3, t3, -1                  # Decrementa contador de digitos enteros
+    beq   zero, zero, bucle_entero    # Repite para el siguiente digito entero
+
+fin_entero:
+    fcvt.s.w ft3, zero                # Inicializa acumulador decimal ft3 = 0.0
+    addi  t1, zero, 468               # Carga direccion base de potencias10_5dig
+    addi  t3, zero, 5                 # Contador de 5 digitos decimales
+
+bucle_decimal:
+    beq   t3, zero, fin_decimal       # Si proceso los 5 decimales, sale del bucle
+    lw    t4, 0(a0)                   # Lee digito decimal actual del BCD
+    beq   t4, zero, sig_digito_decimal # Si el digito es 0, omite multiplicacion
+    fcvt.s.w ft0, t4                  # Convierte digito decimal t4 a float en ft0
+    lw    t5, 0(t1)                   # Lee potencia de 10 correspondiente desde memoria
+    fcvt.s.w ft1, t5                  # Convierte potencia de 10 a float en ft1
+    fmul.s ft0, ft0, ft1              # Calcula ft0 = digito * potencia_10
+    fadd.s ft3, ft3, ft0              # Acumula en ft3 = ft3 + ft0
+sig_digito_decimal:
+    addi  a0, a0, 4                   # Avanza puntero de estructura BCD
+    addi  t1, t1, 4                   # Avanza puntero de tabla de potencias
+    addi  t3, t3, -1                  # Decrementa contador de digitos decimales
+    beq   zero, zero, bucle_decimal   # Repite para el siguiente digito decimal
+
+fin_decimal:
+    lw    t2, 420(zero)               # Carga bits de constante_100000 (100000.0)
+    fmv.w.x ft2, t2                   # Transfiere 100000.0 al registro flotante ft2
+    fdiv.s ft3, ft3, ft2              # Escala parte decimal: ft3 = ft3 / 100000.0
+    fadd.s fa0, fa0, ft3              # Suma parte entera y decimal: fa0 = fa0 + ft3
+
+    beq   t0, zero, fin_bcd2float     # Si el signo es positivo (0), termina
+    lw    t2, 424(zero)               # Carga bits de menos_un_float (-1.0)
+    fmv.w.x ft2, t2                   # Transfiere -1.0 al registro flotante ft2
+    fmul.s fa0, fa0, ft2              # Aplica signo negativo: fa0 = fa0 * -1.0
+
+fin_bcd2float:
+    jalr  zero, 0(ra)                 # Retorna de bcd_a_float con resultado en fa0
+
+# Convierte flotante IEEE-754 (fa0) a estructura BCD (a0)
+float_a_bcd:
+    fmv.x.w t0, fa0                   # Copia los 32 bits IEEE-754 de fa0 al entero t0
+    lw    t1, 492(zero)               # Carga mascara_exponente (0x7F800000)
+    and   t2, t0, t1                  # Extrae bits de exponente en t2
+    beq   t2, t1, caso_error_float2bcd # Si exponente == 255 (Inf o NaN), error de overflow
+
+    lw    t1, 496(zero)               # Carga mascara_magnitud (0x7FFFFFFF)
+    and   t3, t0, t1                  # Extrae magnitud sin signo en t3
+    beq   t3, zero, caso_cero_float2bcd # Si magnitud == 0 (+0.0 o -0.0), llena BCD con ceros
+
+    lw    t4, 500(zero)               # Carga limite_underflow (0.000005)
+    blt   t3, t4, caso_underflow_float2bcd # Si |fa0| < 0.000005, reporta underflow
+
+    lw    t4, 504(zero)               # Carga limite_overflow (2147483648.0)
+    bge   t3, t4, caso_error_float2bcd # Si |fa0| >= 2147483648.0, reporta overflow
+
+    lw    t1, 488(zero)               # Carga mascara_signo (0x80000000)
+    and   t1, t0, t1                  # Aislar bit de signo de fa0
+    beq   t1, zero, signo_positivo    # Si bit de signo == 0, salta a signo_positivo
+    addi  t1, zero, 1                 # Prepara 1 para signo negativo
+    beq   zero, zero, guardar_signo_f2b # Salta a guardar el signo
+signo_positivo:
+    addi  t1, zero, 0                 # Prepara 0 para signo positivo
+guardar_signo_f2b:
+    sw    t1, 0(a0)                   # Guarda signo (0 o 1) en palabra 0 del BCD
+
+    fmv.w.x ft0, t3                   # Carga magnitud positiva |fa0| en ft0
+    fcvt.w.s t2, ft0                  # Convierte parte entera truncada a entero en t2
+    fcvt.s.w ft1, t2                  # Convierte parte entera de vuelta a float en ft1
+    fsub.s ft2, ft0, ft1              # Obtiene parte fraccionaria: ft2 = |fa0| - entero
+
+    lw    t4, 420(zero)               # Carga bits de constante_100000 (100000.0)
+    fmv.w.x ft3, t4                   # Transfiere 100000.0 a ft3
+    fmul.s ft2, ft2, ft3              # Escala fraccion a 5 digitos: ft2 = fraccion * 100000.0
+    fcvt.w.s t3, ft2                  # Convierte fraccion escalada a entero en t3
+
+    addi  t4, zero, 1000              # Inicializa t4 = 1000
+    add   t4, t4, t4                  # t4 = 2000
+    add   t4, t4, t4                  # t4 = 4000
+    addi  t5, t4, 0                   # Respalda 4000 en t5
+    add   t4, t4, t4                  # t4 = 8000
+    add   t4, t4, t4                  # t4 = 16000
+    add   t4, t4, t4                  # t4 = 32000
+    add   t4, t4, t4                  # t4 = 64000
+    add   t4, t4, t4                  # t4 = 128000
+    lw    t4, 468(zero)               # Carga 10000 desde potencias10_5dig en t4
+    add   t5, t4, t4                  # t5 = 20000
+    add   t5, t5, t5                  # t5 = 40000
+    add   t5, t5, t5                  # t5 = 80000
+    add   t4, t5, t4                  # t4 = 90000
+    lw    t5, 468(zero)               # Carga 10000 desde potencias10_5dig en t5
+    add   t4, t4, t5                  # t4 = 100000 (umbral de acarreo decimal)
+    blt   t3, t4, descomponer_f2b     # Si fraccion < 100000, procede a descomponer
+    addi  t3, zero, 0                 # Si fraccion == 100000, reinicia fraccion a 0
+    addi  t2, t2, 1                   # Incrementa en 1 la parte entera por acarreo
+
+descomponer_f2b:
+    addi  t0, a0, 4                   # Apunta t0 a palabra 1 del BCD (primer entero)
+    addi  t1, zero, 428               # Carga direccion base de potencias10_10dig
+    addi  t6, zero, 10                # Contador de 10 digitos enteros
+
+desc_entero_loop:
+    beq   t6, zero, fin_desc_entero   # Si descompuso los 10 enteros, pasa a decimales
+    lw    t5, 0(t1)                   # Carga potencia de 10 actual (divisor)
+    addi  t4, zero, 0                 # Inicializa cociente (digito) en 0
+restas_entero_loop:
+    blt   t2, t5, guardar_dig_ent     # Si residuo t2 < potencia t5, termina division
+    sub   t2, t2, t5                  # Resta potencia: t2 = t2 - t5
+    addi  t4, t4, 1                   # Incrementa digito cociente en 1
+    beq   zero, zero, restas_entero_loop # Repite resta sucesiva
+guardar_dig_ent:
+    sw    t4, 0(t0)                   # Guarda digito entero obtenido en el BCD
+    addi  t0, t0, 4                   # Avanza puntero de escritura en BCD
+    addi  t1, t1, 4                   # Avanza puntero de tabla de potencias
+    addi  t6, t6, -1                  # Decrementa contador de digitos enteros
+    beq   zero, zero, desc_entero_loop # Repite para siguiente posicion entera
+
+fin_desc_entero:
+    addi  t1, zero, 468               # Carga direccion base de potencias10_5dig
+    addi  t6, zero, 5                 # Contador de 5 digitos decimales
+
+desc_decimal_loop:
+    beq   t6, zero, fin_float2bcd     # Si descompuso los 5 decimales, termina
+    lw    t5, 0(t1)                   # Carga potencia de 10 actual (divisor)
+    addi  t4, zero, 0                 # Inicializa cociente (digito) en 0
+restas_decimal_loop:
+    blt   t3, t5, guardar_dig_dec     # Si residuo t3 < potencia t5, termina division
+    sub   t3, t3, t5                  # Resta potencia: t3 = t3 - t5
+    addi  t4, t4, 1                   # Incrementa digito cociente en 1
+    beq   zero, zero, restas_decimal_loop # Repite resta sucesiva
+guardar_dig_dec:
+    sw    t4, 0(t0)                   # Guarda digito decimal obtenido en el BCD
+    addi  t0, t0, 4                   # Avanza puntero de escritura en BCD
+    addi  t1, t1, 4                   # Avanza puntero de tabla de potencias
+    addi  t6, t6, -1                  # Decrementa contador de digitos decimales
+    beq   zero, zero, desc_decimal_loop # Repite para siguiente posicion decimal
+
+caso_cero_float2bcd:
+    addi  t0, a0, 0                   # Copia direccion base de estructura BCD en t0
+    addi  t1, zero, 16                # Contador de 16 palabras
+cero_f2b_loop:
+    sw    zero, 0(t0)                 # Escribe 0 en la palabra actual del BCD
+    addi  t0, t0, 4                   # Avanza a la siguiente palabra
+    addi  t1, t1, -1                  # Decrementa contador
+    bne   t1, zero, cero_f2b_loop     # Repite hasta llenar todo el BCD con ceros
+    jalr  zero, 0(ra)                 # Retorna de float_a_bcd
+
+caso_underflow_float2bcd:
+    addi  t1, zero, 3                 # Carga codigo 3 (Underflow)
+    sw    t1, 0(a0)                   # Escribe estado 3 en palabra 0 del BCD
+    jalr  zero, 0(ra)                 # Retorna de float_a_bcd
+
+caso_error_float2bcd:
+    addi  t1, zero, 2                 # Carga codigo 2 (Overflow / Inf / NaN)
+    sw    t1, 0(a0)                   # Escribe estado 2 en palabra 0 del BCD
+
+fin_float2bcd:
+    jalr  zero, 0(ra)                 # Retorna de float_a_bcd
+
+# Imprime estructura BCD (a0) en la LCD
+bcd_a_ascii:
+    addi  sp, sp, -16                 # Reserva 16 bytes en la pila
+    sw    ra, 0(sp)                   # Guarda direccion de retorno ra
+    sw    s0, 4(sp)                   # Guarda registro s0
+    sw    s1, 8(sp)                   # Guarda registro s1
+    sw    s2, 12(sp)                  # Guarda registro s2
+
+    addi  s0, a0, 0                   # Guarda puntero base de estructura BCD en s0
+    lw    t0, 0(s0)                   # Lee palabra 0 (signo) del BCD
+    beq   t0, zero, saltar_signo_lcd  # Si signo == 0 (+), no imprime '-'
+    addi  a0, zero, 45                # Carga ASCII '-' (45)
+    jal   ra, LCD_EnviarChar          # Imprime '-' en la LCD
+
+saltar_signo_lcd:
+    addi  s1, s0, 4                   # Apunta s1 a palabra 1 (primer digito entero)
+    addi  s2, zero, 9                 # Contador para omitir hasta 9 ceros a la izquierda
+
+omitir_ceros_loop:
+    beq   s2, zero, imprimir_unidades # Si los 9 primeros son cero, imprime el 10mo (unidades)
+    lw    t0, 0(s1)                   # Lee digito entero actual
+    bne   t0, zero, imprimir_enteros_restantes # Si digito != 0, empieza a imprimir
+    addi  s1, s1, 4                   # Avanza al siguiente digito entero
+    addi  s2, s2, -1                  # Decrementa contador de ceros omitibles
+    beq   zero, zero, omitir_ceros_loop # Continua buscando primer digito significativo
+
+imprimir_enteros_restantes:
+    lw    a0, 0(s1)                   # Lee digito entero significativo
+    addi  a0, a0, 48                  # Convierte digito (0-9) a caracter ASCII ('0'-'9')
+    jal   ra, LCD_EnviarChar          # Envia caracter a la LCD
+    addi  s1, s1, 4                   # Avanza al siguiente digito entero
+    addi  s2, s2, -1                  # Decrementa contador de digitos enteros restantes
+    bne   s2, zero, imprimir_enteros_restantes # Repite hasta llegar a las unidades
+
+imprimir_unidades:
+    lw    a0, 0(s1)                   # Lee el decimo digito entero (unidades)
+    addi  a0, a0, 48                  # Convierte a caracter ASCII ('0'-'9')
+    jal   ra, LCD_EnviarChar          # Imprime digito de unidades en la LCD
+    addi  s1, s1, 4                   # Avanza puntero al primer digito decimal
+
+    addi  a0, zero, 46                # Carga ASCII '.' (46)
+    jal   ra, LCD_EnviarChar          # Imprime punto decimal en la LCD
+
+    addi  s2, zero, 5                 # Contador de 5 digitos decimales a imprimir
+imprimir_dec_loop:
+    lw    a0, 0(s1)                   # Lee digito decimal actual
+    addi  a0, a0, 48                  # Convierte a caracter ASCII ('0'-'9')
+    jal   ra, LCD_EnviarChar          # Imprime digito decimal en la LCD
+    addi  s1, s1, 4                   # Avanza al siguiente digito decimal
+    addi  s2, s2, -1                  # Decrementa contador de decimales
+    bne   s2, zero, imprimir_dec_loop # Repite hasta imprimir los 5 decimales
+
+    lw    ra, 0(sp)                   # Restaura ra desde la pila
+    lw    s0, 4(sp)                   # Restaura s0 desde la pila
+    lw    s1, 8(sp)                   # Restaura s1 desde la pila
+    lw    s2, 12(sp)                  # Restaura s2 desde la pila
+    addi  sp, sp, 16                  # Libera los 16 bytes de la pila
+    jalr  zero, 0(ra)                 # Retorna de bcd_a_ascii
+
+# Busca operador (+, -, *, /) en buffer_entrada (a0)
+BuscarOperador:
+    addi  t0, a0, 0                   # Copia puntero de inicio de buffer_entrada en t0
+    lw    t1, 0(t0)                   # Lee el primer caracter de la cadena
+    addi  t2, zero, 45                # Carga ASCII '-' (45)
+    bne   t1, t2, bucle_buscar_op     # Si no inicia con '-', empieza busqueda directa
+    addi  t0, t0, 4                   # Salta signo '-' inicial del primer operando
+
+bucle_buscar_op:
+    lw    t1, 0(t0)                   # Lee caracter actual de buffer_entrada
+    beq   t1, zero, no_encontrado_op  # Si llega al fin de cadena (0), no encontro operador
+
+    addi  t2, zero, 43                # Carga ASCII '+' (43)
+    beq   t1, t2, op_encontrado       # Si es '+', operador encontrado
+    addi  t2, zero, 45                # Carga ASCII '-' (45)
+    beq   t1, t2, op_encontrado       # Si es '-', operador encontrado
+    addi  t2, zero, 42                # Carga ASCII '*' (42)
+    beq   t1, t2, op_encontrado       # Si es '*', operador encontrado
+    addi  t2, zero, 47                # Carga ASCII '/' (47)
+    beq   t1, t2, op_encontrado       # Si es '/', operador encontrado
+
+    addi  t0, t0, 4                   # Avanza al siguiente caracter del buffer
+    beq   zero, zero, bucle_buscar_op # Continua buscando operador
+
+op_encontrado:
+    sw    zero, 0(t0)                 # Reemplaza operador por 0 para delimitar operando 1
+    addi  a0, t1, 0                   # Retorna codigo ASCII del operador en a0
+    addi  a1, t0, 4                   # Retorna puntero al inicio del operando 2 en a1
+    jalr  zero, 0(ra)                 # Retorna de BuscarOperador
+
+no_encontrado_op:
+    addi  a0, zero, 0                 # Retorna 0 en a0 indicando operador no encontrado
+    addi  a1, zero, 0                 # Retorna 0 en a1
+    jalr  zero, 0(ra)                 # Retorna de BuscarOperador
+
+# Lee teclas desde 0xFF200080 hasta presionar '#' (61)
+LeerLineaTeclado:
+    addi  sp, sp, -12                 # Reserva 12 bytes en la pila
+    sw    ra, 0(sp)                   # Guarda direccion de retorno ra
+    sw    s0, 4(sp)                   # Guarda registro s0
+    sw    s1, 8(sp)                   # Guarda registro s1
+
+    addi  s0, a0, 0                   # Guarda puntero de escritura en buffer_entrada
+    addi  s1, zero, 0                 # Inicializa contador de caracteres en 0 (max 15)
+
+bucle_teclado:
+    lw    t0, 0x80(s7)                # Lee registro de estado y datos del teclado MMIO
+    andi  t1, t0, 0x100               # Aisla bit 8 (bandera key_valid)
+    beq   t1, zero, bucle_teclado     # Espera en polling hasta que haya tecla valida
+
+    andi  a0, t0, 0xFF                # Extrae codigo ASCII de la tecla en bits [7:0]
+    sw    zero, 0x84(s7)              # Envia pulso de ACK al controlador de teclado
+
+    addi  t1, zero, 61                # Carga ASCII '=' (61, generado por tecla '#')
+    beq   a0, t1, fin_lectura_teclado # Si presiono '#', finaliza lectura de linea
+
+    addi  t1, zero, 15                # Limite maximo de 15 caracteres en fila 1 de LCD
+    bge   s1, t1, bucle_teclado       # Si ya hay 15 caracteres, ignora teclas extra
+
+    sw    a0, 0(s0)                   # Almacena caracter ASCII en buffer_entrada
+    addi  s0, s0, 4                   # Avanza puntero del buffer 4 bytes
+    addi  s1, s1, 1                   # Incrementa contador de caracteres leidos
+
+    jal   ra, LCD_EnviarChar          # Muestra la tecla presionada en la LCD
+    beq   zero, zero, bucle_teclado     # Continua leyendo la siguiente tecla
+
+fin_lectura_teclado:
+    sw    zero, 0(s0)                 # Escribe terminador nulo (0) al final del buffer
+    lw    ra, 0(sp)                   # Restaura ra desde la pila
+    lw    s0, 4(sp)                   # Restaura s0 desde la pila
+    lw    s1, 8(sp)                   # Restaura s1 desde la pila
+    addi  sp, sp, 12                  # Libera los 12 bytes de la pila
+    jalr  zero, 0(ra)                 # Retorna de LeerLineaTeclado
+
+# Espera cualquier pulsacion en el teclado para continuar
+LeerTecla:
+    lw    t0, 0x80(s7)                # Lee registro de estado del teclado MMIO
+    andi  t1, t0, 0x100               # Verifica bit 8 (key_valid)
+    beq   t1, zero, LeerTecla         # Espera hasta detectar una pulsacion
+    sw    zero, 0x84(s7)              # Envia pulso de ACK al controlador de teclado
+    jalr  zero, 0(ra)                 # Retorna de LeerTecla
+
+# Envia comando (RS = 0) a la LCD en 0xFF2000C0
+LCD_EnviarCmd:
+    lw    t0, 0xC4(s7)                # Lee registro de estado de la LCD
+    andi  t0, t0, 1                   # Aisla bit 0 (bandera lcd_busy)
+    bne   t0, zero, LCD_EnviarCmd     # Espera mientras la LCD este ocupada
+    andi  a0, a0, 0xFF                # Asegura byte de comando con RS = 0 (bit 8 en 0)
+    sw    a0, 0xC0(s7)                # Escribe comando en el registro de datos de la LCD
+    jalr  zero, 0(ra)                 # Retorna de LCD_EnviarCmd
+
+# Envia caracter ASCII (RS = 1) a la LCD en 0xFF2000C0
+LCD_EnviarChar:
+    lw    t0, 0xC4(s7)                # Lee registro de estado de la LCD
+    andi  t0, t0, 1                   # Aisla bit 0 (bandera lcd_busy)
+    bne   t0, zero, LCD_EnviarChar    # Espera mientras la LCD este ocupada
+    andi  a0, a0, 0xFF                # Enmascara los 8 bits del caracter ASCII
+    ori   a0, a0, 0x100               # Activa bit 8 (RS = 1) para modo dato/caracter
+    sw    a0, 0xC0(s7)                # Escribe caracter en el registro de datos de la LCD
+    jalr  zero, 0(ra)                 # Retorna de LCD_EnviarChar
+
+# Imprime cadena de palabras de 32 bits terminada en 0
+ImprimirCadenaLCD:
+    addi  sp, sp, -8                  # Reserva 8 bytes en la pila
+    sw    ra, 0(sp)                   # Guarda direccion de retorno ra
+    sw    s0, 4(sp)                   # Guarda registro s0
+    addi  s0, a0, 0                   # Copia puntero de la cadena en s0
+
+bucle_cad_lcd:
+    lw    a0, 0(s0)                   # Lee palabra con el caracter ASCII actual
+    beq   a0, zero, fin_cad_lcd       # Si es 0 (terminador nulo), termina impresion
+    jal   ra, LCD_EnviarChar          # Envia caracter actual a la LCD
+    addi  s0, s0, 4                   # Avanza a la siguiente palabra de la cadena
+    beq   zero, zero, bucle_cad_lcd     # Repite para el siguiente caracter
+
+fin_cad_lcd:
+    lw    ra, 0(sp)                   # Restaura ra desde la pila
+    lw    s0, 4(sp)                   # Restaura s0 desde la pila
+    addi  sp, sp, 8                   # Libera los 8 bytes de la pila
+    jalr  zero, 0(ra)                 # Retorna de ImprimirCadenaLCD

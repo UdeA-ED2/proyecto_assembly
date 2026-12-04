@@ -33,10 +33,10 @@ module lcd_ctrl #(
     logic        rs_reg;
     logic [7:0]  db_reg;
 
-    assign lcd_rw = 1'b0;
-    assign lcd_rs = rs_reg;
-    assign lcd_db = db_reg;
-    assign busy   = (state != ST_IDLE);
+	 assign lcd_rw = 1'b0;   // Siempre en 0 (solo escritura hacia la LCD)
+    assign lcd_rs = rs_reg; // Pin RS: 0 = comando, 1 = caracter
+    assign lcd_db = db_reg; // Bus paralelo de 8 bits hacia pines D0..D7
+    assign busy   = (state != ST_IDLE); // 1 mientras inicializa o transmite
 
     always_ff @(posedge clk) begin
         if (reset) begin

@@ -34,7 +34,6 @@ module top(input  logic       clk, nreset,
     );
 
     assign syncReset = ~nSyncReset;
-
     // Instancia de Memoria + Decodificador MMIO
     mem mem(
         .clk         (clk_1hz),

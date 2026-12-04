@@ -68,9 +68,9 @@ module mem #(parameter WIDTH=32, DEPTH=1<<12)( // Ampliado a 4096 palabras (16 K
         if (switches_in)
             rd2 = {22'b0, switches};
         else if (keypad_in)
-            rd2 = {23'b0, keypad_data};
+            rd2 = {23'b0, keypad_data}; // Bit [8] = key_valid, Bits [7:0] = ASCII
         else if (lcd_status_in)
-            rd2 = {31'b0, lcd_busy};
+            rd2 = {31'b0, lcd_busy};  // Entrega bit[0] = busy en 0xFF2000C4
         else
             rd2 = rd_B;
     end

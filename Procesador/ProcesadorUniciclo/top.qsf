@@ -54,10 +54,10 @@ set_global_assignment -name EDA_GENERATE_FUNCTIONAL_NETLIST OFF -section_id eda_
 set_global_assignment -name PARTITION_NETLIST_TYPE SOURCE -section_id Top
 set_global_assignment -name PARTITION_FITTER_PRESERVATION_LEVEL PLACEMENT_AND_ROUTING -section_id Top
 set_global_assignment -name PARTITION_COLOR 16764057 -section_id Top
-set_global_assignment -name ENABLE_OCT_DONE ON
+set_global_assignment -name ENABLE_OCT_DONE OFF
 set_global_assignment -name EXTERNAL_FLASH_FALLBACK_ADDRESS 00000000
 set_global_assignment -name USE_CONFIGURATION_DEVICE OFF
-set_global_assignment -name INTERNAL_FLASH_UPDATE_MODE "SINGLE COMP IMAGE WITH ERAM"
+set_global_assignment -name INTERNAL_FLASH_UPDATE_MODE "SINGLE IMAGE WITH ERAM"
 set_global_assignment -name CRC_ERROR_OPEN_DRAIN OFF
 set_global_assignment -name OUTPUT_IO_TIMING_NEAR_END_VMEAS "HALF VCCIO" -rise
 set_global_assignment -name OUTPUT_IO_TIMING_NEAR_END_VMEAS "HALF VCCIO" -fall
@@ -82,7 +82,7 @@ set_global_assignment -name POWER_BOARD_THERMAL_MODEL "NONE (CONSERVATIVE)"
 set_location_assignment PIN_P11 -to clk
 set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to clk
 set_location_assignment PIN_B8 -to nreset
-set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to nreset
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to nreset
 set_location_assignment PIN_F15 -to switches[9]
 set_location_assignment PIN_B14 -to switches[8]
 set_location_assignment PIN_A14 -to switches[7]
@@ -140,4 +140,49 @@ set_global_assignment -name SYSTEMVERILOG_FILE fpudec.sv
 set_global_assignment -name SYSTEMVERILOG_FILE clk_divider.sv
 set_global_assignment -name SYSTEMVERILOG_FILE keypad_ctrl.sv
 set_global_assignment -name SYSTEMVERILOG_FILE lcd_ctrl.sv
+set_location_assignment PIN_V10 -to lcd_rs
+set_location_assignment PIN_V9 -to lcd_e
+set_location_assignment PIN_W10 -to lcd_rw
+set_location_assignment PIN_W9 -to lcd_db[0]
+set_location_assignment PIN_V8 -to lcd_db[1]
+set_location_assignment PIN_W8 -to lcd_db[2]
+set_location_assignment PIN_V7 -to lcd_db[3]
+set_location_assignment PIN_W7 -to lcd_db[4]
+set_location_assignment PIN_W6 -to lcd_db[5]
+set_location_assignment PIN_V5 -to lcd_db[6]
+set_location_assignment PIN_W5 -to lcd_db[7]
+set_location_assignment PIN_AA15 -to keypad_rows[0]
+set_location_assignment PIN_AA14 -to keypad_rows[1]
+set_location_assignment PIN_W13 -to keypad_rows[2]
+set_location_assignment PIN_W12 -to keypad_rows[3]
+set_location_assignment PIN_AB13 -to keypad_cols[0]
+set_location_assignment PIN_AB12 -to keypad_cols[1]
+set_location_assignment PIN_Y11 -to keypad_cols[2]
+set_location_assignment PIN_AB11 -to keypad_cols[3]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to lcd_rw
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to lcd_rs
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to lcd_db[7]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to keypad_rows[3]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to lcd_db[6]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to lcd_e
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to lcd_db[0]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to lcd_db[1]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to lcd_db[2]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to lcd_db[3]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to lcd_db[4]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to lcd_db[5]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to keypad_rows[0]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to keypad_rows[1]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to keypad_rows[2]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to keypad_cols[0]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to keypad_cols[1]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to keypad_cols[2]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to keypad_cols[3]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to keypad_cols
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to keypad_rows
+set_instance_assignment -name WEAK_PULL_UP_RESISTOR ON -to keypad_rows[3]
+set_instance_assignment -name WEAK_PULL_UP_RESISTOR ON -to keypad_rows[2]
+set_instance_assignment -name WEAK_PULL_UP_RESISTOR ON -to keypad_rows[1]
+set_instance_assignment -name WEAK_PULL_UP_RESISTOR ON -to keypad_rows[0]
+set_instance_assignment -name WEAK_PULL_UP_RESISTOR ON -to keypad_rows
 set_instance_assignment -name PARTITION_HIERARCHY root_partition -to | -section_id Top

@@ -1,7 +1,3 @@
-###############################################################################
-# CALCULADORA EN ASSEMBLER RISC-V CON BATERÍA DE PRUEBAS AUTOMÁTICA
-# (ENTREGA 3 - ORGANIZACIÓN DE COMPUTADORES)
-###############################################################################
 
 .global _start                        # Declaración de la etiqueta global de inicio
 
